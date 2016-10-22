@@ -12,7 +12,7 @@ If there is an error in your log file complaining about _alsaaudio_ you may need
 
 These errors might look like this:
 
-> alsaaudio..Device or resource busy [plughw:1]
+> alsaaudio.ALSAAudioError: Device or resource busy [plughw:1]
 
 > alsaaudio.ALSAAudioError: No such file or directory [plughw:1]
 
