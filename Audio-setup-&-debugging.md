@@ -16,7 +16,8 @@ These errors might look like this:
 
 > alsaaudio.ALSAAudioError: No such file or directory [plughw:1]
 
-However, make sure that no other application is using your sound card and that your playback / recording works with other applications.
+However, make sure that no other application is using your sound card and that your playback / recording works with other applications. If you have the right package installed, you can try that by running
+`aplay /usr/share/sounds/alsa/Front_Center.wav`
 
 Selecting the device `default` often works.
 
