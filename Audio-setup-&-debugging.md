@@ -1,9 +1,28 @@
+## Setting up your devices
+
+If you want to change your playback / recording device or the default setting doesn't work for you, you can do that in the configuration file. If you installed into `/opt` as recommended, it is `/etc/opt/AlexaPi/config.yaml`. If you installed elsewhere, the file `config.yaml` is in your `AlexaPi/src` directory.
+
+You may need to adjust the volume and/or input gain for the microphone, you can do this with `alsamixer`.
+Once the adjustments have been made, you can save the settings using `alsactl store`.
+
+
 ## Debugging your setup
 
-## Setting your devices
+If there is an error in your log file complaining about _alsaaudio_ you may need to check the name of your sound card input device.
+
+You can use these commands to figure out your device names:
+```
+arecord -l
+arecord -L
+aplay -l
+aplay -L
+```
+
+If you can't figure it out yourself, be sure to post the output of those commands when asking for help
+
 
 ## Pulseaudio
 
 ### System mode
 
-### User session mode (only AlexaPi)
+### User session mode (AlexaPi as the only audio app)
