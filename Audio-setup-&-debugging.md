@@ -34,6 +34,8 @@ If you can't figure it out yourself, be sure to post the output of those command
 
 ## Pulseaudio
 
+Right now it might not work. We're discussing this in [#38](https://github.com/alexa-pi/AlexaPi/issues/38). You can find some tips in there for the time being. Any help on that is also appreciated.
+
 ### System mode
 
 ### User session mode (AlexaPi as the only audio app)
