@@ -5,6 +5,8 @@
 | desktop                                  	|       ~      	|               ~              	|     ~    	| only interactively                                           	|
 | dummy                                    	|      OK      	|              OK              	|    OK    	|                                                              	|
 
+~ means you should check the _NOTES_ column for explanation / details
+
 ## Raspberry Pi
 
 Works fine by default!
