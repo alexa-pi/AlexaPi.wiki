@@ -24,8 +24,9 @@ You have these options:
 
   `pip install git+https://github.com/duxingkei33/orangepi_PC_gpio_pyH3.git`
 
-  Unfortunately, you have to run AlexaPi under _root_ for this.
-  To do this, after the installation is complete, put
+  Unfortunately, you have to run AlexaPi under _root_ for this. To do this:
+
+  1. If you're running under systemd (as you should), which is the default, after the installation is complete, put
     ```
 # Use this only if you need access to GPIO on a platform that doesn't support root-less GPIO!
 
@@ -34,8 +35,9 @@ User=root
 Group=root
 ProtectHome=false
 ```
+    in `/etc/systemd/system/AlexaPi.service.d/usergroup-root.conf`. Then run `systemctl daemon-reload` for the changes to take effect and then you can (re)start your AlexaPi!
 
-  in `/etc/systemd/system/AlexaPi.service.d/usergroup-root.conf`. Then run `systemctl daemon-reload` for the changes to take effect and then you can (re)start your AlexaPi!
+  2. If you've stuck to the old way, edit `/etc/init.d/AlexaPi` and set the user and group there to `root`.
 
   Be sure to understand what the pin numbers mean before you break your board or spend hours trying to debug it. Check out the [pinout of the Expansion port](https://linux-sunxi.org/Orange_Pi_PC#Expansion_Port) of Orange Pi PC (check other pages for your board, it might be different!) and the [simple formula for calculating the right pin number](http://linux-sunxi.org/GPIO#Accessing_the_GPIO_pins_through_sysfs_with_mainline_kernel).
 
