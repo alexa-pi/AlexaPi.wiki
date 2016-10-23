@@ -44,7 +44,7 @@ ProtectHome=false
 
    Not yet available.
 
-3. Use the _dummy_ platforms.
+3. Use the _dummy_ platform.
 
    If you don't care about button triggering or LEDs, you can use this. You can then run AlexaPi securely under the _alexapi_ user.
 
