@@ -16,4 +16,4 @@
 | desktop                                   	|           OK           	|      X     	|
 | dummy                                     	|            X           	|      X     	|
 
-For feature support like push button, LEDs, etc. see the configuration file template.
+For platform specific features like push button, LEDs, etc. see the configuration file template.
