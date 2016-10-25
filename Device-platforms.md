@@ -9,7 +9,7 @@
 ~ means you should check the _NOTES_ column for explanation / details
 
 ## Feature support (with respect to the _common_ config section)
-|               feature → device_platform ↓ 	| should_confirm_trigger 	| long_press 	|
+|               device_platform ↓ feature → 	| should_confirm_trigger 	| long_press 	|
 |-------------------------------------------	|:----------------------:	|:----------:	|
 | raspberrypi                               	|           OK           	|     OK     	|
 | orangepi                                  	|           OK           	|     OK     	|
