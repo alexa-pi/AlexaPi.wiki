@@ -1,12 +1,3 @@
-|               device → device_platform ↓ 	| Raspberry Pi 	| Orange Pi / A20 or H3 boards 	| Desktops 	| NOTES                                                        	|
-|------------------------------------------	|:------------:	|:----------------------------:	|:--------:	|--------------------------------------------------------------	|
-| raspberrypi                              	|      OK      	|               ~              	|     ~    	| can be run any device with fakeRPiGPIO  for development only 	|
-| orangepi                                 	|       X      	|         OK under root        	|     X    	|                                                              	|
-| desktop                                  	|       ~      	|               ~              	|     ~    	| only interactively                                           	|
-| dummy                                    	|      OK      	|              OK              	|    OK    	|                                                              	|
-
-~ means you should check the _NOTES_ column for explanation / details
-
 ## Raspberry Pi
 
 Works fine by default!
