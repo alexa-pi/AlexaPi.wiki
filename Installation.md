@@ -40,3 +40,5 @@ First you need to obtain a set of credentials from Amazon to use the Alexa Voice
 Follow instructions...
 
 Enjoy :)
+
+**NOTE:** You can also clone the repository to any other directory (and lose the `sudo` for the second command, if you have permission to write to that directory), but you won't be able to run AlexaPi on boot with our init scripts. It is therefore recommended for advanced users (who know what they're doing) only.
