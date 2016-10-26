@@ -1,4 +1,4 @@
-## Register at Amazon
+## 1. Register at Amazon
 
 First you need to obtain a set of credentials from Amazon to use the Alexa Voice service. Make a note of these credentials as you will be asked for them during the install process.
 
@@ -16,7 +16,7 @@ First you need to obtain a set of credentials from Amazon to use the Alexa Voice
         You have to replace `ALEXA.DEVICE.IP.ADDRESS` with the IP (for example 192.168.1.123) of your AlexaPi device (for example Raspberry Pi). This is especially necessary when you are installing from another computer than AlexaPi is gonna run on.
 - Fill some of the other stuff in.
 
-## Installing AlexaPi
+## 2. Install AlexaPi
 
 1. Boot your PC and login to a command prompt.
 2. Make sure you are in `/opt` by issuing
