@@ -1,9 +1,17 @@
 ## Raspberry Pi
 
 Works fine by default!
-_Note: If you are having trouble with the sound cutting off the first few seconds, try running the following command:
- vcgencmd force_audio hdmi 1
-If it works you can add it to cron, with these steps 1) crontab -e 2) @reboot  vcgencmd force_audio hdmi 1 3) save exit and reboot.
+_Note: If you are having trouble with the sound cutting off the first few seconds, try running the following command:_
+
+` vcgencmd force_audio hdmi 1`
+
+_If it works you can add it to cron, with these steps_ 
+
+1) crontab -e 
+
+2) @reboot  vcgencmd force_audio hdmi 1 
+
+3) save, exit and reboot.
 
 ## Orange Pi & other A20 / H3 based boards
 
