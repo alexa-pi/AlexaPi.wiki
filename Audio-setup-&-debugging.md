@@ -21,7 +21,7 @@ However, make sure that no other application is using your sound card and that y
 
 Selecting the device `default` often works.
 
-You can use these commands to figure out your device names:
+You can use these commands to figure out your device names (look for the "plughw:" line):
 ```
 arecord -l
 arecord -L
@@ -31,6 +31,9 @@ aplay -L
 
 If you can't figure it out yourself, be sure to post the output of those commands when asking for help
 
+## HDMI Audio
+
+If you are using HDMI out and are losing the first part of audio playback try running `vcgencmd force_audio hdmi 1`
 
 ## Pulseaudio
 
