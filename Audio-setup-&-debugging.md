@@ -31,9 +31,9 @@ aplay -L
 
 If you can't figure it out yourself, be sure to post the output of those commands when asking for help
 
-## HDMI Audio
+## (Raspberry Pi) HDMI Audio
 
-If you are using HDMI out and are losing the first part of audio playback try running `vcgencmd force_audio hdmi 1`
+If you are using HDMI out and are losing the first part of audio playback try running `vcgencmd force_audio hdmi 1`. See the [[Raspberry Pi section|Devices#raspberry-pi]] in [[Devices]] for details.
 
 ## Pulseaudio
 
