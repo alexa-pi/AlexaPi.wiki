@@ -29,6 +29,8 @@ aplay -l
 aplay -L
 ```
 
+This site has some good information regarding alsa: [http://www.volkerschatz.com/noise/alsa.html](http://www.volkerschatz.com/noise/alsa.html)
+
 If you can't figure it out yourself, be sure to post the output of those commands when asking for help
 
 ## (Raspberry Pi) HDMI Audio
