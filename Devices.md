@@ -54,6 +54,42 @@ ProtectHome=false
 
    If you don't care about button triggering or LEDs, you can use this. You can then run AlexaPi securely under the _alexapi_ user.
 
+## C.H.I.P. computer
+
+You have these options:
+
+1. Use the _chip_ platform.
+
+  This will allow you to use a push button and LEDs! 
+  Right now, you have to install the library for this manually:
+
+  `pip install git+https://github.com/xtacocorex/CHIP_IO.git`
+
+  Unfortunately, you have to run AlexaPi under _root_ for this. To do this:
+
+  1. If you're running under systemd (as you should), which is the default, after the installation is complete, put
+    ```
+# Use this only if you need access to GPIO on a platform that doesn't support root-less GPIO!
+
+[Service]
+User=root
+Group=root
+ProtectHome=false
+```
+    in `/etc/systemd/system/AlexaPi.service.d/usergroup-root.conf`. Then run `systemctl daemon-reload` for the changes to take effect and then you can (re)start your AlexaPi!
+
+  2. If you've stuck to the old way, edit `/etc/init.d/AlexaPi` and set the user and group there to `root`.
+
+  Be sure to understand what the pin numbers mean before you break your board or spend hours trying to debug it. Check out the [pinout of the Expansion port](http://docs.getchip.com/chip.html#pin-headers) of the C.H.I.P. computer.
+
+2. Use the general _sysfs gpio_ platform.
+
+   Not yet available.
+
+3. Use the _dummy_ platform.
+
+   If you don't care about button triggering or LEDs, you can use this. You can then run AlexaPi securely under the _alexapi_ user.
+
 ## Desktop / development machine
 
 The best option is probably the `desktop` platform as it will allow you to trigger Alexa with your keyboard.
