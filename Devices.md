@@ -28,20 +28,7 @@ You have these options:
 
   `pip install git+https://github.com/duxingkei33/orangepi_PC_gpio_pyH3.git`
 
-  Unfortunately, you have to run AlexaPi under _root_ for this. To do this:
-
-  1. If you're running under systemd (as you should), which is the default, after the installation is complete, put
-    ```
-# Use this only if you need access to GPIO on a platform that doesn't support root-less GPIO!
-
-[Service]
-User=root
-Group=root
-ProtectHome=false
-```
-    in `/etc/systemd/system/AlexaPi.service.d/usergroup-root.conf`. Then run `systemctl daemon-reload` for the changes to take effect and then you can (re)start your AlexaPi!
-
-  2. If you've stuck to the old way, edit `/etc/init.d/AlexaPi` and set the user and group there to `root`.
+  Unfortunately, you have to run AlexaPi under _root_ for this. To do this, follow the instructions on the page [Running as root](https://github.com/alexa-pi/AlexaPi/wiki/Running-as-root).
 
   Be sure to understand what the pin numbers mean before you break your board or spend hours trying to debug it. Check out the [pinout of the Expansion port](https://linux-sunxi.org/Orange_Pi_PC#Expansion_Port) of Orange Pi PC (check other pages for your board, it might be different!) and the [simple formula for calculating the right pin number](http://linux-sunxi.org/GPIO#Accessing_the_GPIO_pins_through_sysfs_with_mainline_kernel).
 
@@ -56,6 +43,8 @@ ProtectHome=false
 
 ## C.H.I.P. computer
 
+_Note: The on-board audio for this card is currently not working very well._  The beginning of audio files are clipped off, and long audio files become scrambled.  It is recommended to use an external audio card for the C.H.I.P. for now.
+
 You have these options:
 
 1. Use the _chip_ platform.
@@ -65,20 +54,7 @@ You have these options:
 
   `pip install git+https://github.com/xtacocorex/CHIP_IO.git`
 
-  Unfortunately, you have to run AlexaPi under _root_ for this. To do this:
-
-  1. If you're running under systemd (as you should), which is the default, after the installation is complete, put
-    ```
-# Use this only if you need access to GPIO on a platform that doesn't support root-less GPIO!
-
-[Service]
-User=root
-Group=root
-ProtectHome=false
-```
-    in `/etc/systemd/system/AlexaPi.service.d/usergroup-root.conf`. Then run `systemctl daemon-reload` for the changes to take effect and then you can (re)start your AlexaPi!
-
-  2. If you've stuck to the old way, edit `/etc/init.d/AlexaPi` and set the user and group there to `root`.
+  Unfortunately, you have to run AlexaPi under _root_ for this. To do this, follow the instructions on the page [Running as root](https://github.com/alexa-pi/AlexaPi/wiki/Running-as-root).
 
   Be sure to understand what the pin numbers mean before you break your board or spend hours trying to debug it. Check out the [pinout of the Expansion port](http://docs.getchip.com/chip.html#pin-headers) of the C.H.I.P. computer.
 
