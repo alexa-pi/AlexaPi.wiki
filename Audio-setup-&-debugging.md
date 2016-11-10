@@ -16,10 +16,12 @@ These errors might look like this:
 
 > alsaaudio.ALSAAudioError: No such file or directory [plughw:1]
 
-However, make sure that no other application is using your sound card and that your playback / recording works with other applications. If you have the right package installed, you can try that by running
-`aplay /usr/share/sounds/alsa/Front_Center.wav`
+However, make sure that no other application is using your sound card and that your playback / recording works with other applications. 
 
-Selecting the device `default` often works.
+1. To test playback, run `aplay /usr/share/sounds/alsa/Front_Center.wav`
+2. To rest recording, run `arecord -D yourdevice test.wav` - exit with CTRL+C and `aplay test.wav`
+
+Selecting the device `default` for input and / or output often works.
 
 You can use these commands to figure out your device names (look for the "plughw:" line):
 ```
@@ -41,6 +43,21 @@ If you are using HDMI out and are losing the first part of audio playback try ru
 
 Right now it might not work. We're discussing this in [#38](https://github.com/alexa-pi/AlexaPi/issues/38). You can find some tips in there for the time being. Any help on that is also appreciated.
 
+### Disabling PA
+
+All under root:
+```
+mkdir -p /var/lib/AlexaPi/.config/pulse
+chown -R alexapi:alexapi /var/lib/AlexaPi/
+usermod --home /var/lib/AlexaPi alexapi
+cp /etc/pulse/client.conf /var/lib/AlexaPi/.config/pulse/
+# edit /var/lib/AlexaPi/.config/pulse/client.conf and set "autospawn = no"
+```
+
 ### System mode
+
+This is the preferred (and possibly the only sensible) way to run PA with AlexaPi.
+
+TODO How-To.
 
 ### User session mode (AlexaPi as the only audio app)
