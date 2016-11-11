@@ -31,6 +31,7 @@ aplay -l
 aplay -L
 ```
 
+# Audio debugging script
 To help in debugging and tracking down audio issues, please use the following command as a standard form of data collection:
 
 ```
