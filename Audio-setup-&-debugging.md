@@ -31,6 +31,14 @@ aplay -l
 aplay -L
 ```
 
+To help in debugging and tracking down audio issues, please use the following as a standard form of data collection:
+
+Enter these two commands in the terminal:
+```
+cd ~/
+wget http://www.alsa-project.org/alsa-info.sh -O alsa-info.sh && bash alsa-info.sh
+```
+
 This site has some good information regarding alsa: [http://www.volkerschatz.com/noise/alsa.html](http://www.volkerschatz.com/noise/alsa.html)
 
 If you can't figure it out yourself, be sure to post the output of those commands when asking for help
