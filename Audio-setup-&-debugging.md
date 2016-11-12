@@ -42,9 +42,14 @@ This site has some good information regarding alsa: [http://www.volkerschatz.com
 
 If you can't figure it out yourself, be sure to post the output of those commands when asking for help
 
-## (Raspberry Pi) HDMI Audio
+## Raspberry Pi-specific
+### HDMI Audio
 
 If you are using HDMI out and are losing the first part of audio playback try running `vcgencmd force_audio hdmi 1`. See the [[Raspberry Pi section|Devices#raspberry-pi]] in [[Devices]] for details.
+
+### Arch Linux
+
+The internal audio is not enabled by default in Arch Linux see the [Raspberry Pi/Audio section in Arch wiki](https://wiki.archlinux.org/index.php/Raspberry_Pi#Audio) on how to do that manually.
 
 ## Pulseaudio
 
