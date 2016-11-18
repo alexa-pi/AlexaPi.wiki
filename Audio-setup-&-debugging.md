@@ -68,7 +68,9 @@ cp /etc/pulse/client.conf /var/lib/AlexaPi/.config/pulse/
 
 ### Running in System-Wide mode
 
-This is the preferred (and possibly the only sensible) way to run PA with AlexaPi.
+This is the preferred (and possibly the only sensible) way to run PA with AlexaPi. 
+
+-In addition i would call it experimental for now
 
 This is setup and working on a Raspberry Pi 2 model B, running a relatively clean install of Raspbian Pixel. Its also notable that i am not running a headless system, and the user pi automatically logs in and loads to the desktop (and then MagicMirror2).  
 We are also going to run pulseaudio in system-wide mode as a daemon, and there are some warnings about unexpected behavior and the like so YMMV; but this worked for me (read more about that [here](https://www.freedesktop.org/wiki/Software/PulseAudio/Documentation/User/SystemWide/)).  
@@ -84,7 +86,7 @@ chown -R alexapi:alexapi /var/lib/AlexaPi/
 usermod --home /var/lib/AlexaPi alexapi
 cp /etc/pulse/client.conf /var/lib/AlexaPi/.config/pulse/
 ```
--- note I believe I left the client.conf unchanged from default and autospawn=no was already set - basically this is teh same from disabling PA above  
+-- note I believe I left the client.conf unchanged from default and autospawn=no was already set - basically this is the same from disabling PA above  
 
 Next install the required pulseaudio modules, and optionally uninstall the depreciated modules as recommended on [freedesktop.org](https://www.freedesktop.org/wiki/Software/PulseAudio/Documentation/User/PerfectSetup/). Have a look at that page to understand how these things will work - there may also be things there to try if this setup doesn't work for you.
 
