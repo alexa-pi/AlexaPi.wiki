@@ -66,10 +66,84 @@ cp /etc/pulse/client.conf /var/lib/AlexaPi/.config/pulse/
 # edit /var/lib/AlexaPi/.config/pulse/client.conf and set "autospawn = no"
 ```
 
-### System mode
+### Running in System-Wide mode
 
 This is the preferred (and possibly the only sensible) way to run PA with AlexaPi.
 
-TODO How-To.
+This is setup and working on a Raspberry Pi 2 model B, running a relatively clean install of Raspbian Pixel. Its also notable that i am not running a headless system, and the user pi automatically logs in and loads to the desktop (and then MagicMirror2).  We are also going to run pulseaudio in system-wide mode as a deamon, and there are some warnings about unexpected behavior and the like so YMMV; but this worked for me (read more about that here; https://www.freedesktop.org/wiki/Software/PulseAudio/Documentation/User/SystemWide/).  Depending on a variety of things you may need to use sudo to elevate permissions on commands listed below (i.e. just put sudo in front of any of the commands if you get permission denied - you know to be care with sudo though right). 
+
+Setup and Configure Pulseaudio: 
+Create a home directory in /var/lib to prevent permission errors (as suggested by renekliment here: https://github.com/alexa-pi/AlexaPi/issues/38) under root or with sudo:
+
+`mkdir -p /var/lib/AlexaPi/
+chown -R alexapi:alexapi /var/lib/AlexaPi/
+usermod --home /var/lib/AlexaPi alexapi
+cp /etc/pulse/client.conf /var/lib/AlexaPi/.config/pulse/
+-- note I believe I left the client.conf unchanged from default and autospawn=no was already set`  
+
+
+Next install the required pulseaudio modules, and optionally uninstall the depreciated modules as recommended on freedesktop.org (https://www.freedesktop.org/wiki/Software/PulseAudio/Documentation/User/PerfectSetup/)   have a look at that page to understand how these things will work - there may also be things there to try if this setup doesn't work for you: 
+
+`apt install pulseaudio pavucontrol
+apt remove pavumeter paman padevchooser`
+
+once that completes, we add the pi (or yor user) and alexapi users to the pulse-access group, and just for good measure add the pulse user to the audio group:
+
+`adduser pulse audio
+adduser <username or pi> pulse-access
+adduser alexapi pulse-access`
+
+Next we need to create the systemd service so pulseaudio will start on boot in system wide mode: 
+
+create the file in you text editor, i used nano: 
+
+`sudo nano /etc/systemd/system/pulseaudio.service`
+
+in the new blank file that opens, place the following text: 
+
+`
+[Unit]
+Description=PulseAudio Daemon
+
+[Install]
+WantedBy=multi-user.target
+
+[Service]
+Type=simple
+PrivateTmp=true
+ExecStart=/usr/bin/pulseaudio –system –realtime –disallow-exit –no-cpu-limit
+`
+
+exit and save the file in the editor (for nano [ctrl] + x, then y, then [enter] )
+
+Now need to enable the systemd service so it starts automatically: 
+
+`sudo systemctl enable pulseaudio.service`
+
+Last we need to configure config.yaml for AlexaPi to use pulseaudio:
+(If you didn't install AlexaPi in /opt, the file config.yaml is in your AlexaPi/src directory.)
+
+`sudo nano /etc/opt/AlexaPi/config.yaml `
+
+in this file look for the line
+
+`input_device: "plughw:1"`
+
+and change it to 
+
+`input_device: "pulse"`
+
+next find 
+
+`output: "alsa"`
+
+and change it to 
+
+`output: "pulse"`
+
+you can leave output_device: "default" as is.
+
+Reboot your system and verify everything is working!  (hopefully it is)
+
 
 ### User session mode (AlexaPi as the only audio app)
