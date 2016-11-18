@@ -84,7 +84,7 @@ chown -R alexapi:alexapi /var/lib/AlexaPi/
 usermod --home /var/lib/AlexaPi alexapi
 cp /etc/pulse/client.conf /var/lib/AlexaPi/.config/pulse/
 ```
--- note I believe I left the client.conf unchanged from default and autospawn=no was already set`  
+-- note I believe I left the client.conf unchanged from default and autospawn=no was already set - basically this is teh same from disabling PA above  
 
 Next install the required pulseaudio modules, and optionally uninstall the depreciated modules as recommended on [freedesktop.org](https://www.freedesktop.org/wiki/Software/PulseAudio/Documentation/User/PerfectSetup/). Have a look at that page to understand how these things will work - there may also be things there to try if this setup doesn't work for you.
 
