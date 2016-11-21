@@ -63,6 +63,8 @@ Make these pin numbers don't overlap with your DAC's pinout:
     rec_light: 25
 ```
 
+Alternatively, if you don't need a button, nor LEDs, you can just use the _dummy_ device platform and it won't touch your GPIO at all.
+
 
 ## PulseAudio
 
