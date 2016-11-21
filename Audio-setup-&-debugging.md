@@ -51,6 +51,19 @@ If you are using HDMI out and are losing the first part of audio playback try ru
 
 The internal audio is not enabled by default in Arch Linux see the [Raspberry Pi/Audio section in Arch wiki](https://wiki.archlinux.org/index.php/Raspberry_Pi#Audio) on how to do that manually.
 
+### External DAC Support
+
+Some external DACs might have issues with the default Device Platform configuration. This may or may not include an unresponsive audio system with no sign of normal ALSA audio errors.  The HiFiBerry DAC+ for example needs GPIO pins of its' own to receive audio from your pi. The default platform config uses PIN 18 as an optional button, which is one of the same pins used by the DAC to communicate.
+
+Make these pin numbers don't overlap with your DAC's pinout:
+```
+  raspberrypi:
+    button: 7
+    plb_light: 24
+    rec_light: 25
+```
+
+
 ## PulseAudio
 
 You might get errors regarding PulseAudio. This is very probably due to the fact that you're running a GUI installation of your OS with PA in session mode and you want to run AlexaPi as a daemon under another user. Unfortunately things don't work like this, because this way PA is there only for the user _pi_.
