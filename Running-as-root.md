@@ -3,16 +3,13 @@ However, in those edge cases where it is required, the means to do this are list
 
 ## SystemD
 
-If you're running under systemd (as you should), which is the default, after the installation is complete, put
-```
-# Use this only if you need access to GPIO on a platform that doesn't support root-less GPIO!
+If you're running under systemd (as you should), which is the default, after the installation is complete, do
 
-[Service]
-User=root
-Group=root
-ProtectHome=false
 ```
-in `/etc/systemd/system/AlexaPi.service.d/usergroup-root.conf`. Then run `systemctl daemon-reload` for the changes to take effect and then you can (re)start your AlexaPi!
+cp /opt/AlexaPi/src/scripts/unit-overrides/usergroup-root.conf /etc/systemd/system/AlexaPi.service.d/
+```
+
+Then run `systemctl daemon-reload` for the changes to take effect and then you can (re)start your AlexaPi!
 
 ## Classic Init Script
 
