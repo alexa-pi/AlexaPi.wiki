@@ -80,7 +80,7 @@ You have these options:
 
 All under root (or `sudo` before every command):
 
-- Until #82 is merged (or if you have an older install), you have to create a home directory for the user _alexapi_ to prevent permission errors:
+- If you have an older install, you have to create a home directory for the user _alexapi_ to prevent permission errors:
 
     ```
 mkdir -p /var/lib/AlexaPi/.config/pulse
@@ -104,7 +104,7 @@ Note that there are some warnings about unexpected behavior and the like, but yo
 
 **Setup and Configure Pulseaudio:** 
 
-- Until #82 is merged (or if you have an older install), you have to create a home directory for the user _alexapi_ to prevent permission errors:
+- If you have an older install, you have to create a home directory for the user _alexapi_ to prevent permission errors:
 
     ```
 sudo mkdir -p /var/lib/AlexaPi/.config/pulse/
