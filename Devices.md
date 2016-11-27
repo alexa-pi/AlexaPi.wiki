@@ -24,11 +24,8 @@ You have these options:
 1. Use the _orangepi_ platform.
 
   This will allow you to use a push button and LEDs! 
-  Right now, you have to install the library for this manually:
 
-  `pip install git+https://github.com/duxingkei33/orangepi_PC_gpio_pyH3.git`
-
-  Unfortunately, you have to run AlexaPi under _root_ for this. To do this, follow the instructions on the page [Running as root](https://github.com/alexa-pi/AlexaPi/wiki/Running-as-root).
+  Unfortunately, you have to run AlexaPi under _root_ for this. To do this, follow the instructions on the page [Running as root](https://github.com/alexa-pi/AlexaPi/wiki/Running-as-root). Then, change the platform in your configuration file.
 
   Be sure to understand what the pin numbers mean before you break your board or spend hours trying to debug it. Check out the [pinout of the Expansion port](https://linux-sunxi.org/Orange_Pi_PC#Expansion_Port) of Orange Pi PC (check other pages for your board, it might be different!) and the [simple formula for calculating the right pin number](http://linux-sunxi.org/GPIO#Accessing_the_GPIO_pins_through_sysfs_with_mainline_kernel).
 
@@ -50,11 +47,8 @@ You have these options:
 1. Use the _chip_ platform.
 
   This will allow you to use a push button and LEDs! 
-  Right now, you have to install the library for this manually:
 
-  `pip install git+https://github.com/xtacocorex/CHIP_IO.git`
-
-  Unfortunately, you have to run AlexaPi under _root_ for this. To do this, follow the instructions on the page [Running as root](https://github.com/alexa-pi/AlexaPi/wiki/Running-as-root).
+  Unfortunately, you have to run AlexaPi under _root_ for this. To do this, follow the instructions on the page [Running as root](https://github.com/alexa-pi/AlexaPi/wiki/Running-as-root). Then, change the platform in your configuration file.
 
   Be sure to understand what the pin numbers mean before you break your board or spend hours trying to debug it. Check out the [pinout of the Expansion port](http://docs.getchip.com/chip.html#pin-headers) of the C.H.I.P. computer.
 
