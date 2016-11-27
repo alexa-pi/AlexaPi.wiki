@@ -7,10 +7,10 @@
 This feature is controlled by a systemd unit override file _/etc/systemd/system/AlexaPi.service.d/restart.conf_.
 
 If you wish to enable it: 
-`sudo mv /etc/systemd/system/AlexaPi.service.d/restart.conf.disabled /etc/systemd/system/AlexaPi.service.d/restart.conf`
+`sudo cp /opt/AlexaPi/src/scripts/unit-overrides/restart.conf /etc/systemd/system/AlexaPi.service.d/`
 
 And to disable it: 
-`sudo mv /etc/systemd/system/AlexaPi.service.d/restart.conf /etc/systemd/system/AlexaPi.service.d/restart.conf.disabled`
+`sudo rm /etc/systemd/system/AlexaPi.service.d/restart.conf`
 
 And `sudo systemctl daemon-reload` for the changes to take effect. 
 
