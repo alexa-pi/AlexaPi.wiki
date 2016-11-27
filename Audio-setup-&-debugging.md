@@ -80,16 +80,8 @@ You have these options:
 
 All under root (or `sudo` before every command):
 
-- If you have an older install, you have to create a home directory for the user _alexapi_ to prevent permission errors:
-
-    ```
-mkdir -p /var/lib/AlexaPi/.config/pulse
-chown -R alexapi:alexapi /var/lib/AlexaPi/
-usermod --home /var/lib/AlexaPi alexapi
 ```
-- Then
-
-    ```
+mkdir -p /var/lib/AlexaPi/.config/pulse
 cp /etc/pulse/client.conf /var/lib/AlexaPi/.config/pulse/
 # edit /var/lib/AlexaPi/.config/pulse/client.conf and set "autospawn = no"
 ```
@@ -104,16 +96,8 @@ Note that there are some warnings about unexpected behavior and the like, but yo
 
 **Setup and Configure Pulseaudio:** 
 
-- If you have an older install, you have to create a home directory for the user _alexapi_ to prevent permission errors:
-
-    ```
-sudo mkdir -p /var/lib/AlexaPi/.config/pulse/
-sudo chown -R alexapi:alexapi /var/lib/AlexaPi/
-sudo usermod --home /var/lib/AlexaPi alexapi
 ```
-
-- Then:
-    ```
+mkdir -p /var/lib/AlexaPi/.config/pulse
 sudo cp /etc/pulse/client.conf /var/lib/AlexaPi/.config/pulse/
 ```
 -- Note: I believe I left the `client.conf` unchanged from default and `autospawn=no` was already set - basically this is the same from disabling PA above.
