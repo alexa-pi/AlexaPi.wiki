@@ -100,8 +100,11 @@ Note that there are some warnings about unexpected behavior and the like, but yo
 mkdir -p /var/lib/AlexaPi/.config/pulse
 sudo cp /etc/pulse/client.conf /var/lib/AlexaPi/.config/pulse/
 ```
--- Note: I believe I left the `client.conf` unchanged from default and `autospawn=no` was already set - basically this is the same from disabling PA above. Also if you see issues with permissions in the log file for /var/lib/AlexaPi you may need to run these commands: 
+-- Note: I believe I left the `client.conf` unchanged from default and `autospawn=no` was already set - basically this is the same from disabling PA above. 
+
+Also if you see issues with permissions in the log file for /var/lib/AlexaPi (if you have an older install), you may need to run these commands: 
 ```
+# create and set a home directory for the user alexapi
 chown -R alexapi:alexapi /var/lib/AlexaPi/
 usermod --home /var/lib/AlexaPi alexapi
 ```
@@ -162,7 +165,10 @@ input_device: "pulse"
 output: "pulse"
 output_device: ""
 ```
-note for the output device, you may need to set it to "pulse", or run `aplay -L` and select one of the hw devices listed to get this to work correctly.  You may have to experiment a little to see what works best.  
+
+    **Note:** For the output device, you may need to set it to `pulse`, or run `aplay -L` and select one of the hw devices listed to get this to work correctly.  You may have to experiment a little to see what works best.
+    
+    **Note** from @renekliment: I don't think `output_device` works for PA and I believe it should be left empty. Are you sure?
 
 - Reboot your system and verify everything is working!  (hopefully it is)
 
