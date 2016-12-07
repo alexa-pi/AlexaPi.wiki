@@ -100,7 +100,11 @@ Note that there are some warnings about unexpected behavior and the like, but yo
 mkdir -p /var/lib/AlexaPi/.config/pulse
 sudo cp /etc/pulse/client.conf /var/lib/AlexaPi/.config/pulse/
 ```
--- Note: I believe I left the `client.conf` unchanged from default and `autospawn=no` was already set - basically this is the same from disabling PA above.
+-- Note: I believe I left the `client.conf` unchanged from default and `autospawn=no` was already set - basically this is the same from disabling PA above. Also if you see issues with permissions in the log file for /var/lib/AlexaPi you may need to run these commands: 
+```
+chown -R alexapi:alexapi /var/lib/AlexaPi/
+usermod --home /var/lib/AlexaPi alexapi
+```
 
 - Next install the required PulseAudio modules, and optionally uninstall the deprecated modules as recommended on [freedesktop.org](https://www.freedesktop.org/wiki/Software/PulseAudio/Documentation/User/PerfectSetup/). Have a look at that page to understand how these things will work - there may also be things there to try if this setup doesn't work for you.
 
@@ -158,6 +162,7 @@ input_device: "pulse"
 output: "pulse"
 output_device: ""
 ```
+note for the output device, you may need to set it to "pulse", or run `aplay -L` and select one of the hw devices listed to get this to work correctly.  You may have to experiment a little to see what works best.  
 
 - Reboot your system and verify everything is working!  (hopefully it is)
 
