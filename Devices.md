@@ -60,6 +60,16 @@ You have these options:
 
    If you don't care about button triggering or LEDs, you can use this. You can then run AlexaPi securely under the _alexapi_ user.
 
+## Magic Mirror
+
+This platform is used to integrate AlexaPi with the Magic Mirror. 
+
+The main Magic Mirror project (framework and default modules) can be found here: https://github.com/MichMich/MagicMirror
+
+AlexaPi Integrates with a third party module to display visual feedback on the screen (listening, processing, speaking etc) via this module: https://github.com/dgonano/MMM-AlexaPi
+
+During setup, choose the `magicmirror` platform. If both systems are installed on the same device with default address' & ports the configuration file does not need to be changed. It will setup a web server and start communicating. 
+
 ## Desktop / development machine
 
 The best option is probably the `desktop` platform as it will allow you to trigger Alexa with your keyboard.
