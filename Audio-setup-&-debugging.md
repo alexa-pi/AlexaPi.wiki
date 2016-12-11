@@ -96,27 +96,28 @@ Note that there are some warnings about unexpected behavior and the like, but yo
 
 **Setup and Configure Pulseaudio:** 
 
-```
-mkdir -p /var/lib/AlexaPi/.config/pulse
-sudo cp /etc/pulse/client.conf /var/lib/AlexaPi/.config/pulse/
-```
--- Note: I believe I left the `client.conf` unchanged from default and `autospawn=no` was already set - basically this is the same from disabling PA above. 
-
-Also if you see issues with permissions in the log file for /var/lib/AlexaPi (if you have an older install), you may need to run these commands: 
-```
-# create and set a home directory for the user alexapi
-chown -R alexapi:alexapi /var/lib/AlexaPi/
-usermod --home /var/lib/AlexaPi alexapi
-```
-
-- Next install the required PulseAudio modules, and optionally uninstall the deprecated modules as recommended on [freedesktop.org](https://www.freedesktop.org/wiki/Software/PulseAudio/Documentation/User/PerfectSetup/). Have a look at that page to understand how these things will work - there may also be things there to try if this setup doesn't work for you.
+- Install PulseAudio and optionally uninstall the deprecated modules as recommended on [freedesktop.org](https://www.freedesktop.org/wiki/Software/PulseAudio/Documentation/User/PerfectSetup/). Have a look at that page to understand how these things will work - there may also be things there to try if this setup doesn't work for you.
 
     ```
 sudo apt install pulseaudio pavucontrol
 sudo apt remove pavumeter paman padevchooser
 ```
 
-- Once that completes, we add the _pi_ (or your user) and _alexapi_ users to the `pulse-access` group, and just for good measure add the _pulse_ user to the `audio` group:
+- Run these commands:
+    ```
+mkdir -p /var/lib/AlexaPi/.config/pulse
+sudo cp /etc/pulse/client.conf /var/lib/AlexaPi/.config/pulse/
+```
+    Edit `/var/lib/AlexaPi/.config/pulse/client.conf` and set `autospawn=no`.
+
+    Also if you see issues with permissions in the log file for /var/lib/AlexaPi (if you have an older install), you may need to run these commands: 
+    ```
+# create and set a home directory for the user alexapi
+chown -R alexapi:alexapi /var/lib/AlexaPi/
+usermod --home /var/lib/AlexaPi alexapi
+```
+
+- Next, we add the _pi_ (or your user) and _alexapi_ users to the `pulse-access` group, and just for good measure add the _pulse_ user to the `audio` group:
 
     ```
 sudo adduser pulse audio
