@@ -124,6 +124,8 @@ sudo adduser <username or pi> pulse-access
 sudo adduser alexapi pulse-access
 ```
 
+    If you are running the root override (like on a CHIP or Orange Pi), you also need to add the user root into the pulse-access group: `sudo adduser root pulse-access`.
+
 - Next we need to create the systemd service so PulseAudio will start on boot in system wide mode: 
 Create the file in you text editor, i used nano:
 
