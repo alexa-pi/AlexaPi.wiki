@@ -169,10 +169,6 @@ output: "pulse"
 output_device: ""
 ```
 
-    **Note:** For the output device, you may need to set it to `pulse`, or run `aplay -L` and select one of the hw devices listed to get this to work correctly.  You may have to experiment a little to see what works best.
-    
-    **Note** from @renekliment: I don't think `output_device` works for PA and I believe it should be left empty. Are you sure?
-
 - Reboot your system and verify everything is working!  (hopefully it is)
 
 
