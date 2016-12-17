@@ -9,5 +9,10 @@ Since AlexaPi is an open(-source) project, anyone can contribute and luckily, ma
 * [Mason Stone](https://github.com/maso27)
 * [Nascent Objects](https://github.com/nascentobjects)
 * [René Kliment](https://github.com/renekliment)
+* [A-Ron](https://github.com/asmagill)
+* [GadgetReactor](https://github.com/GadgetReactor)
+* [Aleksey Maksimov](https://github.com/lechat)
+* [tteague](https://github.com/illperipherals)
+* [Dion Gonano](https://github.com/dgonano)
 
 If you feel your name should be here, please tell us or add yourself.
