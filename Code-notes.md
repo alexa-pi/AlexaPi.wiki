@@ -45,18 +45,12 @@ Configuration of AlexaPi is stored in a file called _config.yaml_, which as the 
 
 The last existing file in this ordered list will be used. That means normally _/etc/opt/AlexaPi/config.yml_ is used, but if you create _config.yaml_ in the latter paths, it will be used instead. 
 
-## Advanced Install
-
-For those of you that prefer to install the code manually or tweak things here's a few pointers...
+## How it works internally
 
 The Amazon AVS credentials are stored in the configuration file called config.yaml which is used by auth_web.py and main.py, there is a template with blank values.
 
-The auth_web.py is a simple web server to generate the refresh token via oAuth to the amazon users account, it then appends this to creds.py and displays it on the browser.
+The auth_web.py is a simple web server to generate the refresh token via OAuth to the Amazon users account, it then fills this in the configuration file and displays it in the browser.
 
-main.py is the 'main' alexa client it simply runs on a while True loop waiting either the trigger word "Alexa," or for the button to be pressed. It then records audio and when the button is released (or 5 seconds has passed in the case of the trigger word) it posts this to the AVS service using the requests library, When the response comes back it is played back using vlc via an os system call. 
+main.py is the 'main' Alexa client. It simply runs on a `while True` loop waiting either for the trigger word "Alexa," or for the button to be pressed. It then records audio and when the button is released it posts this to the AVS service using the `requests` library. When the response comes back it is played back using vlc. 
 
-The LED's are a visual indicator of status, I used a duel Red/Green LED but you could also use separate LEDS, Red is connected to GPIO 24 and green to GPIO 25, When recording the RED LED will be lit when the file is being posted and waiting for the response both LED's are lit (or in the case of a dual R?G LED it goes Yellow) and when the response is played only the Green LED is lit. If The client gets an error back from AVS then the Red LED will flash 3 times.
-
-The internet_on() routine is testing the connection to the Amazon auth server as I found that running the script on boot it was failing due to the network not being fully established so this will keep it retrying until it can make contact before getting the auth token.
-
-The auth token is generated from the request_token the auth_token is then stored in a local memcache with and expiry of just under an hour to align with the validity at Amazon, if the function fails to get an access_token from memcache it will then request a new one from Amazon using the refresh token.
+The LEDs are a visual indicator of the status. Dual red/green LED can be used as well as separate LEDs. Red is connected to GPIO 24 and green to GPIO 25. When recording the red LED will be lit when the file is being posted and waiting for the response both LED's are lit (or in the case of a dual R?G LED it goes Yellow) and when the response is played only the green LED is lit. If the client gets an error back from AVS then the red LED will flash 3 times.
