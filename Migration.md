@@ -1,8 +1,10 @@
 ## From other AlexaPi repositories (@sammachin, @maso27, ...) or AlexaCHIP, AlexaOPi, ...
 
+This repository is a major rewrite that requires you to delete the whole old version and set up the new one from scratch.
+
 ### Backup
 
-This repository is a major rewrite that requires you to delete the whole old version and set up the new one from scratch. First back up your `creds.py` and these lines:
+First back up your `creds.py` and these lines:
 ```
 #Settings
 button = 18 #GPIO Pin with button connected
