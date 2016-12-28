@@ -9,7 +9,7 @@ if you've stuck to the classic, run
 `sudo less /var/log/AlexaPi.log`.
 
 ### Debug mode
-For better debugging, stop the AlexaPi service: `sudo systemctl AlexaPi.service` 
+For better debugging, stop the AlexaPi service: `sudo systemctl stop AlexaPi.service` 
 
 and run AlexaPi interactively in debug mode: `/opt/AlexaPi/src/main.py -d`
 
