@@ -1,3 +1,7 @@
+### Service status
+
+If you encounter any problems, first check `sudo systemctl status AlexaPi.service` to see if your AlexaPi is running.
+
 ### Logs
 If your AlexaPi isn't running on startup you can check the log for errors. 
 If you're on systemd, run 
