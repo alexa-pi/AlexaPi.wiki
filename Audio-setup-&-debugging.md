@@ -169,8 +169,7 @@ output: "pulse"
 output_device: ""
 ```
 
-- Reboot your system and verify everything is working!  (hopefully it is)
-
+- Reboot your system and check to see that everything is working.  If the audio playback is choppy, you can try installing VLC manually with `sudo apt-get install vlc`.
 
 ### User session mode (AlexaPi as the only audio app)
 TODO
