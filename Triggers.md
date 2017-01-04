@@ -45,10 +45,12 @@ This is a nice and popular open-source engine.
 ### platform
 
 #### Specific configuration options
-- **event_type** - either _oneshot_, or _continuous_; this highly depends on the underlying platform (_oneshot_ is always supported, _continuous_ doesn't have to be)
+- **event_type** - either _oneshot-vad_, _continuous_ or _continuous-vad_; this highly depends on the underlying platform (_oneshot_ is always supported, _continuous_ and _continuous-vad_ doesn't have to be)
 
     here is an example with GPIO button:
  
-    if set to _oneshot_, after you press the button, AlexaPi gets triggered and VAD (voice activity detection) kicks in and decides when to end the recording
+    if set to _oneshot-vad_, after you press the button, AlexaPi gets triggered and VAD (voice activity detection) kicks in and decides when to end the recording
 
-    if set to _continuous_, the almost same happens, but as long as you press the button, AlexaPi records your voice, so you can make pauses in your speech as you like; note that this doesn't disable VAD, so the recording may not end as soon as you release the button
+    if set to _continuous-vad_, the almost same happens, but as long as you press the button, AlexaPi records your voice (it forces her to record), so you can make pauses in your speech as you like; note that this doesn't disable VAD, so the recording may not end as soon as you release the button
+
+    if set to _continuous_, AlexaPi will record exactly as long as you press the button
