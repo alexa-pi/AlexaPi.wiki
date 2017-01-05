@@ -13,3 +13,9 @@ git pull
 
 ### Does AlexaPi support Amazon Music?
 Yes, but you have to apply at [Amazon Developer](https://developer.amazon.com) portal for permission. You'll find that in your device setting - same as when you registered the device.
+
+### Can I switch the language to German, etc?
+Not currently. (or at least we're not aware of such option)
+
+### Can I discover my devices with AlexaPi like with Echo?
+No. AVS API doesn't have a way to connect the devices to Amazon. You can probably still do this by setting up your own Alexa skills, but that's a different thing than AlexaPi.
