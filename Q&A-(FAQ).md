@@ -22,3 +22,6 @@ No. AVS API doesn't have a way to connect the devices to Amazon. You can probabl
 
 ### How do I change my location, time zone, units, ...?
 This is not up to us. Do that over at Amazon: https://alexa.amazon.com 
+
+### Why do I see the AlexaPi device offline in the Alexa app? / Why do I get "Timers and alarms are not currently supported on this device"?
+Because we use the old AVS API. This will change when we suport the new API.
