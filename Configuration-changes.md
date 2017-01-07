@@ -1,4 +1,6 @@
 ## Since v1.3 (in Unreleased)
+- Added section `triggers`
+    - replaces sections / options: `sphinx`, `platform/common/long_press` and `platform/*/should_confirm_trigger` ... add the `triggers` section, in there set the options from the replaced sections (if you changed the defaults) and then delete the replaced sections
 - Added an `event_commands` section. Put custom shell commands here to run at
     - Startup
     - Start of interaction with Alexa
