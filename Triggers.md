@@ -10,6 +10,8 @@ This is the other tricky part of AlexaPi. I'm gonna put it up straight: doing th
 - Hardware. People have various audio hardware (soundcards, microphones) and probably each person has something that no other has. Therefore the input for the hotword detector is different. Also, the mic input levels are a factor and doing echo cancellation is hard, because some people use an on-board mic, some use PS3 Eye on a 2m cable away from the speakers who knows how and it's just impossible to do one thing that will work for at least the majority of the users. This is something people have to deal with themselves. Amazon's devices are all the same, well-defined and that's where they have a significant advantage.
 - The recognition model. An universal model might not get the best results compared to a personal model, that's pretty obvious. If you want the best recognition for your hardware setup and your voice, you have to create your own model.
 
+Apart from setting the right parameters of the voice trigger engines, to get an optimal recognition rate, note that your microphone quality and input levels in `alsamixer` (and possibly a PulseAudio companion) are a factor. 
+
 ### Pocketsphinx
 
 This is a nice and popular open-source engine.
