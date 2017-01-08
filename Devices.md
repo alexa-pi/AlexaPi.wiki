@@ -6,6 +6,7 @@
 | chip                                     	|       X      	|              X               	|   OK under root  	|     X    	|                                                                  	|
 | desktop                                  	|       ~      	|               ~              	|     ~            	|     ~    	| only interactively                                               	|
 | magicmirror                                   |      OK       |               ~               |     ~                |     ~         | Should run on any device as it is only web based but is untested.     |
+| hyperion                                   |      OK       |               ~               |     ~                |     ~         | Should run on any device as it only connects to external Hyperion service.    
 | dummy                                    	|      OK      	|              OK              	|    OK            	|     OK   	|                                                                  	|
 
 '~' Please check the _NOTES_ column for explanation / details
@@ -18,6 +19,7 @@
 | chip                                  	|           OK           	|     OK     	|
 | desktop                                   	|           OK           	|      X     	|
 | magicmirror                                   |           OK                  |      X        |
+| hyperion                                      |           OK                  |      X        |
 | dummy                                     	|            X           	|      X     	|
 
 For platform-specific features like push button, LEDs, etc. see the configuration file template.
