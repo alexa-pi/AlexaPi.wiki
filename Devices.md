@@ -98,6 +98,18 @@ AlexaPi Integrates with a third party module to display visual feedback on the s
 
 During setup, choose the `magicmirror` platform. If both systems are installed on the same device with default address' & ports the configuration file does not need to be changed. It will setup a web server and start communicating. 
 
+## Hyperion
+
+This platform is used to integrate AlexaPi with the (Hyperion Ambient Lightning Software)[https://hyperion-project.org]. 
+
+For more information about Hyperion and setup instruction see the project page.
+
+AlexaPi uses the default Hyperion JSON-API to change the visualization according to the current state.
+
+During setup, choose the `hyperion` platform. If both systems are installed on the same device with default address & ports the configuration file does not need to be changed.
+
+For further state, color and effect customizations see the `platforms/hyperion` section in the configuration file.
+
 ## Desktop / development machine
 
 The best option is probably the `desktop` platform as it will allow you to trigger Alexa with your keyboard.
