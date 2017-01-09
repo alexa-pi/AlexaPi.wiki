@@ -27,7 +27,7 @@ This is a nice and popular open-source engine.
 
     from pocketsphinx's FAQ:
 
-    > Threshold must be tuned for every keyphrase on a test data to get the right balance missed detections and false alarms. You can try values like 1e-5 to 1e-50.
+    > Threshold must be tuned for every keyphrase on a test data to get the right balance missed detections and false alarms. You can try values like 1e-5 (less false positives, harder to recognise) to 1e-50 (more false positives, easier to recognise).
 
 #### Useful resources:
 - http://cmusphinx.sourceforge.net/wiki/faq
