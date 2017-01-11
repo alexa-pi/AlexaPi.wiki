@@ -9,6 +9,7 @@
 - Added section `platforms/hyperion` to
     - Configure connection to Hyperion
     - Customize effects, colors and behavior for different states
+- Added `sox` playback handler option in addition to `vlc`
 
 ## Since v1.2 (in v1.3)
 - Introduced a YAML configuration file as opposed to having some config options in the source code.
