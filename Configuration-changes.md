@@ -10,6 +10,7 @@
     - Configure connection to Hyperion
     - Customize effects, colors and behavior for different states
 - Added `sox` playback handler option in addition to `vlc`
+    - This playback handler accepts the `playback_padding` configuration option to add the specified seconds of silence to the beginning and ending of each audio file. This may improve audio playback of Orange Pi and CHIP devices. A value of `1` second is often more than effective enough.
 
 ## Since v1.2 (in v1.3)
 - Introduced a YAML configuration file as opposed to having some config options in the source code.
