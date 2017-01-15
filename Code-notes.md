@@ -4,13 +4,6 @@ By default, shairport-sync (the airplay client) uses port 5000.  This is no prob
 
 As a result, I have changed the authorization port for AlexaPi to 5050.  Note that you will have to change the settings within the developer website for this to work.
 
-## Configuration
-
-Configuration of AlexaPi is stored in a file called _config.yaml_, which as the extension suggests uses the [YAML](http://yaml.org/) format. AlexaPi looks for this file in several locations:
-- _/etc/opt/AlexaPi_
-- the _src_ subdirectory of _AlexaPi_ installation (_AlexaPi/src_)
-
-The last existing file in this ordered list will be used. That means normally _/etc/opt/AlexaPi/config.yml_ is used, but if you create _config.yaml_ in the latter paths, it will be used instead. 
 
 ## How it works internally
 
