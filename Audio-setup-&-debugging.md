@@ -8,28 +8,31 @@ Once the adjustments have been made, you can save the settings using `alsactl st
 
 ## Debugging your setup
 
-If there is an error in your log file complaining about _alsaaudio_ you may need to check the name of your sound card input device.
+If there is an error in your log file complaining about _alsaaudio_ you may need to tinker your audio setup.
+These errors might be these:
 
-These errors might look like this:
+- Invalid `input_device` in config:
 
-> alsaaudio.ALSAAudioError: Device or resource busy [plughw:1]
+    > alsaaudio.ALSAAudioError: No such file or directory [plughw:1]
 
-> alsaaudio.ALSAAudioError: No such file or directory [plughw:1]
+    Check the name of your sound card input device. Selecting the device `default` for input and / or output often works.
 
-However, make sure that no other application is using your sound card and that your playback / recording works with other applications. 
-
-1. To test playback, run `aplay /usr/share/sounds/alsa/Front_Center.wav`
-2. To rest recording, run `arecord -D yourdevice test.wav` - exit with CTRL+C and `aplay test.wav`
-
-Selecting the device `default` for input and / or output often works.
-
-You can use these commands to figure out your device names (look for the "plughw:" line):
-```
+    You can use these commands to figure out your device names:
+    ```
 arecord -l
 arecord -L
 aplay -l
 aplay -L
 ```
+- Another application is using your device:
+    
+    > alsaaudio.ALSAAudioError: Device or resource busy [plughw:1]
+
+    If you are running a desktop OS, it might be PulseAudio in user-session mode. You have to run PA in system-wide mode in order to run AlexaPi. Scroll down for more info.
+
+### Checking if your system audio works
+1. To test playback, run `aplay /usr/share/sounds/alsa/Front_Center.wav`
+2. To rest recording, run `arecord -D yourdevice test.wav` - exit with CTRL+C and `aplay test.wav`
 
 ## Audio debugging script
 To help in debugging and tracking down audio issues, please use the following command as a standard form of data collection:
