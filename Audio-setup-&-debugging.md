@@ -73,8 +73,6 @@ Alternatively, if you don't need a button, nor LEDs, you can just use the _dummy
 
 You might get errors regarding PulseAudio. This is very probably due to the fact that you're running a GUI installation of your OS with PA in session mode and you want to run AlexaPi as a daemon under another user. Unfortunately things don't work like this, because this way PA is there only for the user _pi_.
 
-This is still experimental. We're discussing things in [#38](https://github.com/alexa-pi/AlexaPi/issues/38). Any help on this is appreciated.
-
 You have these options:
 
 ### Disabling PA
