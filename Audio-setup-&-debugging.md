@@ -177,6 +177,12 @@ output_device: ""
 ### User session mode (AlexaPi as the only audio app)
 TODO
 
+### PulseAudio via dmix
+
+Alternatively, you can force PA to use dmix, so other apps can use ALSA directly.
+See https://wiki.archlinux.org/index.php/PulseAudio#ALSA.2Fdmix_without_grabbing_hardware_device
+_Warning:_ This has not been tested. Feedback is welcome.
+
 ### Using other user's (pi for example) PA instance
 
 This is crazy and not supported (nor will ever be). You'd have to setup up some permissions, the actual socket (unix or TCP) to communicate and you'd have to make sure the user pi is always (and first) logged in before starting AlexaPi.
