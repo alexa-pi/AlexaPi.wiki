@@ -55,7 +55,7 @@ You have these options:
 
   Unfortunately, you have to run AlexaPi under _root_ for this. To do this, follow the instructions on the page [Running as root](https://github.com/alexa-pi/AlexaPi/wiki/Running-as-root). Then, change the platform in your configuration file.
 
-  Be sure to understand what the pin numbers mean before you break your board or spend hours trying to debug it. Check out the [pinout of the Expansion port](https://linux-sunxi.org/Orange_Pi_PC#Expansion_Port) of Orange Pi PC or the [Orange Pi Zero](https://linux-sunxi.org/Xunlong_Orange_Pi_Zero) (check other pages for your board, it might be different!) and the [simple formula for calculating the right pin number](http://linux-sunxi.org/GPIO#Accessing_the_GPIO_pins_through_sysfs_with_mainline_kernel).
+  Be sure to understand what the pin numbers mean before you break your board or spend hours trying to debug it. Check out the [pinout of the Expansion port](https://linux-sunxi.org/Orange_Pi_PC#Expansion_Port) of Orange Pi PC or the [Orange Pi Zero](https://linux-sunxi.org/Xunlong_Orange_Pi_Zero#Expansion_Port) (check other pages for your board, it might be different!) and the [simple formula for calculating the right pin number](http://linux-sunxi.org/GPIO#Accessing_the_GPIO_pins_through_sysfs_with_mainline_kernel).
 
 
 2. Use the general _sysfs gpio_ platform.
