@@ -39,6 +39,15 @@ systemctl daemon-reload
 sudo rm -rf /etc/opt/AlexaPi
 ```
 
+### How to try the dev branch
+
+After you have done the `sudo git clone ...` do
+```
+cd /opt/AlexaPi
+git checkout dev
+```
+
+and then run install normally. It is highly recommended you use a new config. Otherwise, you'd have to manually update your config, which can be much more difficult.
 
 ### Does AlexaPi support Amazon Music?
 Yes, but you have to apply at [Amazon Developer](https://developer.amazon.com) portal for permission. You'll find that in your device setting - same as when you registered the device.
