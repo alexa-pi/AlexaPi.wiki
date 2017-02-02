@@ -11,6 +11,35 @@ git pull
 
 3. Update your configuration file if necessary - consult the `config.template.yaml` and `CHANGELOG.md`.
 
+### How do I uninstall AlexaPi?
+
+1. To be nice to AlexaPi, first stop it & disable it:
+    ```
+sudo systemctl disable AlexaPi.service
+sudo systemctl stop AlexaPi.service
+```
+
+2. Remove AlexaPi:
+    ```
+sudo rm -rf /opt/AlexaPi
+
+# For systemd install:
+sudo rm -rf /etc/systemd/system/AlexaPi.service.d/
+sudo rm /usr/lib/systemd/system/AlexaPi.service
+
+# For classic init install:
+sudo rm /var/log/AlexaPi.log
+sudo rm /etc/init.d/AlexaPi
+
+systemctl daemon-reload
+```
+
+3. (optional) Remove all configuration:
+    ```
+sudo rm -rf /etc/opt/AlexaPi
+```
+
+
 ### Does AlexaPi support Amazon Music?
 Yes, but you have to apply at [Amazon Developer](https://developer.amazon.com) portal for permission. You'll find that in your device setting - same as when you registered the device.
 
