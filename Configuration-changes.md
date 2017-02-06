@@ -12,6 +12,9 @@
 - Added `sox` playback handler option in addition to `vlc`
     - add `sound/playback_padding` configuration option; this adds the specified seconds of silence to the beginning and ending of each audio file. This may improve audio playback of Orange Pi and CHIP devices. A value of `1` second is often more than effective enough.
 - Changed pocketsphinx's default threshold in the config template from 1e-5 to 1e-10, which should bring better trigger word recognition with hopefully no (or very few) false triggers. Tweak this value in your config as necessary.
+- `sound/` changes:
+    - added `allow_unlisted_input_device` 
+    - `input_device` - default is now changed to _default_ and the field is validated now
 
 ## Since v1.2 (in v1.3)
 - Introduced a YAML configuration file as opposed to having some config options in the source code.
