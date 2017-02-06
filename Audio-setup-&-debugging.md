@@ -19,11 +19,17 @@ These errors might be these:
 
     You can use these commands to figure out your device names:
     ```
-arecord -l
 arecord -L
-aplay -l
 aplay -L
 ```
+
+    If you use an incorrect / unlisted device name, AlexaPi will tell you and exit with the list of _correct_ options. If you for some reason cannot use a name from the list, use the override config option. Otherwise, please stick to the listed names.
+
+    To list your sound cards, use 
+    ``` 
+aplay -l
+arecord -l
+````
 - Another application is using your device:
     
     > alsaaudio.ALSAAudioError: Device or resource busy [plughw:1]
