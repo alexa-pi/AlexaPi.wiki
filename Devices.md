@@ -7,20 +7,22 @@
 | desktop                                  	|       ~      	|               ~              	|     ~            	|     ~    	| only interactively                                               	|
 | magicmirror                                   |      OK       |               ~               |     ~                |     ~         | Should run on any device as it is only web based but is untested.     |
 | hyperion                                   |      OK       |               ~               |     ~                |     ~         | Should run on any device as it only connects to external Hyperion service.    
+| serial                                   |      OK       |               OK               |     OK                |     OK         | Should run on any device.    
 | dummy                                    	|      OK      	|              OK              	|    OK            	|     OK   	|                                                                  	|
 
 '~' Please check the _NOTES_ column for explanation / details
 
-# Feature support (with respect to the _common_ config section)
-|               device_platform ↓ feature → 	| should_confirm_trigger 	| long_press 	|
-|-------------------------------------------	|:----------------------:	|:----------:	|
-| raspberrypi                               	|           OK           	|     OK     	|
-| orangepi                                  	|           OK           	|     OK     	|
-| chip                                  	|           OK           	|     OK     	|
-| desktop                                   	|           OK           	|      X     	|
-| magicmirror                                   |           OK                  |      X        |
-| hyperion                                      |           OK                  |      X        |
-| dummy                                     	|            X           	|      X     	|
+# Feature support
+|               device_platform ↓ feature → 	| long_press (trigger)	|
+|-------------------------------------------	|:----------:	|
+| raspberrypi                               	|     OK     	|
+| orangepi                                  	|     OK     	|
+| chip                                  	|     OK     	|
+| desktop                                   	|      X     	|
+| magicmirror                                   |      X        |
+| hyperion                                      |      X        |
+| serial                                        |      OK       |
+| dummy                                     	|      X     	|
 
 For platform-specific features like push button, LEDs, etc. see the configuration file template.
 
@@ -98,7 +100,7 @@ AlexaPi Integrates with a third party module to display visual feedback on the s
 
 During setup, choose the `magicmirror` platform. If both systems are installed on the same device with default address' & ports the configuration file does not need to be changed. It will setup a web server and start communicating. 
 
-## Hyperion (unreleased)
+## Hyperion
 
 This platform is used to integrate AlexaPi with the [Hyperion Ambient Lightning Software](https://hyperion-project.org). 
 
@@ -109,6 +111,12 @@ AlexaPi uses the default Hyperion JSON-API to change the visualization according
 During setup, choose the `hyperion` platform. If both systems are installed on the same device with default address & ports the configuration file does not need to be changed.
 
 For further state, color and effect customizations see the `platforms/hyperion` section in the configuration file.
+
+## Serial
+
+This allows using indication / triggers that communicate via a serial port. Examples of using this are
+- Arduino with LEDs and a button with our example code: https://github.com/alexa-pi/AlexaPi-Arduino just because you can, or because you have a device that doesn't have any low-level peripherals, like an OpenWRT/LEDE router with no GPIO exposed, but equipped with USB that you can use for an Arduino.
+- Teddy Ruxpin project (the config defaults are for this)
 
 ## Desktop / development machine
 
