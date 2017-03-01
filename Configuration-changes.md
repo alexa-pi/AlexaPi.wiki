@@ -17,6 +17,7 @@
 - `sound/` changes:
     - added `allow_unlisted_input_device` 
     - `input_device` - default is now changed to _default_ and the field is validated now
+- Added section `platforms/serial`
 
 ## Since v1.2 (in v1.3)
 - Introduced a YAML configuration file as opposed to having some config options in the source code.
