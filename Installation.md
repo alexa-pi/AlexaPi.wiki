@@ -25,6 +25,7 @@ First you need to obtain a set of credentials from Amazon to use the Alexa Voice
     cd /opt
     ```
 3. Make sure you have the bare minimum to use git and compile
+
     Debian OSs (Debian, Raspbian, OSMC, OpenElec...)
     ```
     sudo apt-get install git build-essentials
