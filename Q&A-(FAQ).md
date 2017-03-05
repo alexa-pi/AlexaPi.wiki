@@ -6,10 +6,15 @@ cd /opt/AlexaPi
 
 2. Pull from the repo:
    ```
-git pull
+sudo git pull
 ```
 
-3. Update your configuration file if necessary - consult the `config.template.yaml` and `CHANGELOG.md`.
+3. Run the setup script again
+    ```
+sudo ./src/scripts/setup.sh
+```
+
+3. Start with a fresh config or update your configuration file - consult the `config.template.yaml`, `CHANGELOG.md` and [Configuration changes wiki page](https://github.com/alexa-pi/AlexaPi/wiki/Configuration-changes).
 
 ### How do I uninstall AlexaPi?
 
