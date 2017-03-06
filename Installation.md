@@ -43,7 +43,9 @@ First you need to obtain a set of credentials from Amazon to use the Alexa Voice
     sudo ./AlexaPi/src/scripts/setup.sh
     ```
 
-Follow instructions...
+    Follow instructions...
+
+6. Reboot your machine or start AlexaPi with `systemctl start AlexaPi.service` ... check the status with `systemctl status AlexaPi.service`.
 
 Enjoy :)
 
