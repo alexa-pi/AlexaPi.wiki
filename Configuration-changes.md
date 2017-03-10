@@ -1,4 +1,7 @@
-## Since v1.4 (in Unreleased)
+## Since v1.5 (in Unreleased)
+
+## Since v1.4 (in v1.5)
+No changes.
 
 ## Since v1.3 (in v1.4)
 - Added an `event_commands` section. Put custom shell commands here to run at
