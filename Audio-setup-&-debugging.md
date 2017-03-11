@@ -40,6 +40,14 @@ arecord -l
 1. To test playback, run `aplay /usr/share/sounds/alsa/Front_Center.wav`
 2. To rest recording, run `arecord -D yourdevice test.wav` - exit with CTRL+C and `aplay test.wav`
 
+## Checking AlexaPi's recordings
+
+If you get _null_ responses, you might wanna check the sound AlexaPi records. First, run in the [Debug mode](https://github.com/alexa-pi/AlexaPi/wiki/Debugging#debug-mode) and then check the directory `/tmp/AlexaPi-runtime-xxx` (where _xxx_ is some random string) for the file `recording.wav`. This has to be played with special `aplay` settings:
+
+```
+aplay -r 16000 -f S16_LE recording.wav
+```
+
 ## Audio debugging script
 To help in debugging and tracking down audio issues, please use the following command as a standard form of data collection:
 
