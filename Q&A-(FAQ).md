@@ -71,3 +71,13 @@ This is not up to us. Do that over at Amazon: https://alexa.amazon.com
 
 ### Why do I see the AlexaPi device offline in the Alexa app? / Why do I get "Timers and alarms are not currently supported on this device"?
 Because we use the old AVS API. This will change when we suport the new API.
+
+### What's the difference between [Amazon's sample app](https://github.com/alexa/alexa-avs-sample-app) and AlexaPi?
+
+|                        | Amazon's sample app | AlexaPi              |
+|------------------------|---------------------|----------------------|
+| language / environment | Java & node.js      | Python               |
+| headless               | AFAIK can be done   | YES                  |
+| device support         | unknown             | excellent            |
+| AVS API support        | excellent           | uses old API version |
+| community development  | no ([bugfixes only](https://github.com/alexa/alexa-avs-sample-app/blob/master/CONTRIBUTING.md#pull-requests))  | YES                  |
