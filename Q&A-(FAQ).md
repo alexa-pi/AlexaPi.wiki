@@ -1,48 +1,48 @@
 ### How do I upgrade AlexaPi?
 1. Go to your installation directory, which is `/opt/AlexaPi` by default:
     ```
-cd /opt/AlexaPi
-```
+    cd /opt/AlexaPi
+    ```
 
 2. Pull from the repo:
-   ```
-sudo git pull
-```
+    ```
+    sudo git pull
+    ```
 
 3. Run the setup script again
     ```
-sudo ./src/scripts/setup.sh
-```
+    sudo ./src/scripts/setup.sh
+    ```
 
-3. Start with a fresh config or update your configuration file - consult the `config.template.yaml`, `CHANGELOG.md` and [Configuration changes wiki page](https://github.com/alexa-pi/AlexaPi/wiki/Configuration-changes).
+4. Start with a fresh config or update your configuration file - consult the `config.template.yaml`, `CHANGELOG.md` and [Configuration changes wiki page](https://github.com/alexa-pi/AlexaPi/wiki/Configuration-changes).
 
 ### How do I uninstall AlexaPi?
 
 1. To be nice to AlexaPi, first stop it & disable it:
     ```
-sudo systemctl disable AlexaPi.service
-sudo systemctl stop AlexaPi.service
-```
+    sudo systemctl disable AlexaPi.service
+    sudo systemctl stop AlexaPi.service
+    ```
 
 2. Remove AlexaPi:
     ```
-sudo rm -rf /opt/AlexaPi
+    sudo rm -rf /opt/AlexaPi
 
-# For systemd install:
-sudo rm -rf /etc/systemd/system/AlexaPi.service.d/
-sudo rm /usr/lib/systemd/system/AlexaPi.service
+    # For systemd install:
+    sudo rm -rf /etc/systemd/system/AlexaPi.service.d/
+    sudo rm /usr/lib/systemd/system/AlexaPi.service
 
-# For classic init install:
-sudo rm /var/log/AlexaPi.log
-sudo rm /etc/init.d/AlexaPi
+    # For classic init install:
+    sudo rm /var/log/AlexaPi.log
+    sudo rm /etc/init.d/AlexaPi
 
-systemctl daemon-reload
-```
+    systemctl daemon-reload
+    ```
 
 3. (optional) Remove all configuration:
     ```
-sudo rm -rf /etc/opt/AlexaPi
-```
+    sudo rm -rf /etc/opt/AlexaPi
+    ```
 
 ### How to try the dev branch
 
