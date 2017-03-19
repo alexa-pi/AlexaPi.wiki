@@ -64,6 +64,7 @@ Not currently. (or at least we're not aware of such option)
 
 ### Can I discover my devices with AlexaPi like with Echo?
 No. AVS API doesn't have a way to connect the devices to Amazon. You can probably still do this by setting up your own Alexa skills, but that's a different thing than AlexaPi.
+
 AlexaPi will allow you to control your devices such as Hue provided you also have a genuine Echo in the network which acts as a gateway between the Alexa service and your Hue bridge.
 
 ### How do I change my location, time zone, units, ...?
