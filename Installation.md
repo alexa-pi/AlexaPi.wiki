@@ -67,6 +67,8 @@ Now that you have installed AlexaPi there's a couple of things you need to do.
 
 - If you have a **desktop OS** (such as default Raspbian), you have to set up **[system-wide PulseAudio](https://github.com/alexa-pi/AlexaPi/wiki/Audio-setup-&-debugging#pulseaudio)**. You usually get _dbus_ and _pulseaudio_ error in the log if you don't do this.
 
+- If you got this working, but **audio playback is choppy**, try changing the playback handler in the config from _vlc_ to _sox_. This will be default in later versions of AlexaPi.
+
 - **READ THE WHOLE [DOCUMENTATION](https://github.com/alexa-pi/AlexaPi/wiki) BEFORE ASKING.**
 
 Enjoy :)
