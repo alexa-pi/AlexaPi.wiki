@@ -36,7 +36,9 @@ First you need to obtain a set of credentials from Amazon to use the Alexa Voice
     ```
     sudo git clone https://github.com/alexa-pi/AlexaPi.git
     ```
-        
+    
+    NOTE: You can also clone the repository to any other directory (and lose the `sudo` here, if you have permission to write to that directory), but you won't be able to run AlexaPi on boot with our init scripts. It is therefore recommended for advanced users (who know what they're doing) only.     
+
 5. Run the setup script
 
     ```
@@ -45,8 +47,26 @@ First you need to obtain a set of credentials from Amazon to use the Alexa Voice
 
     Follow instructions...
 
-6. Reboot your machine or start AlexaPi with `systemctl start AlexaPi.service` ... check the status with `systemctl status AlexaPi.service`.
+## 3. Post-installation steps
+
+Now that you have installed AlexaPi there's a couple of things you need to do.
+
+**DO NOT REPORT AN ISSUE UNLESS YOU HAVE READ THIS THOROUGHLY!**
+
+- Reboot your machine **or** start AlexaPi with 
+    ```
+    systemctl start AlexaPi.service
+    ```
+- Check the status of AlexaPi with 
+    ```
+    systemctl status AlexaPi.service
+    ```
+    If it is not running, be sure to see the full **[logs](https://github.com/alexa-pi/AlexaPi/wiki/Debugging#logs)**.
+
+- In a lot of cases, you have to **setup your input / output devices properly** in the configuration file. Read the **[Audio setup & debugging](https://github.com/alexa-pi/AlexaPi/wiki/Audio-setup-&-debugging)** section in the documentation.
+
+- If you have a **desktop OS** (such as default Raspbian), you have to set up **[system-wide PulseAudio](https://github.com/alexa-pi/AlexaPi/wiki/Audio-setup-&-debugging#pulseaudio)**. You usually get _dbus_ and _pulseaudio_ error in the log if you don't do this.
+
+- **READ THE WHOLE [DOCUMENTATION](https://github.com/alexa-pi/AlexaPi/wiki) BEFORE ASKING.**
 
 Enjoy :)
-
-**NOTE:** You can also clone the repository to any other directory (and lose the `sudo` for the second command, if you have permission to write to that directory), but you won't be able to run AlexaPi on boot with our init scripts. It is therefore recommended for advanced users (who know what they're doing) only.
