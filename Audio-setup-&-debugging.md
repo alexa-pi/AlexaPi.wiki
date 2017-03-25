@@ -19,17 +19,17 @@ These errors might be these:
 
     You can use these commands to figure out your device names:
     ```
-arecord -L
-aplay -L
-```
+    arecord -L
+    aplay -L
+    ```
 
     If you use an incorrect / unlisted device name, AlexaPi will tell you and exit with the list of _correct_ options. If you for some reason cannot use a name from the list, use the override config option. Otherwise, please stick to the listed names.
 
     To list your sound cards, use 
     ``` 
-aplay -l
-arecord -l
-````
+    aplay -l
+    arecord -l
+    ````
 - Another application is using your device:
     
     > alsaaudio.ALSAAudioError: Device or resource busy [plughw:1]
@@ -114,31 +114,31 @@ Note that there are some warnings about unexpected behavior and the like, but yo
 - Install PulseAudio and optionally uninstall the deprecated modules as recommended on [freedesktop.org](https://www.freedesktop.org/wiki/Software/PulseAudio/Documentation/User/PerfectSetup/). Have a look at that page to understand how these things will work - there may also be things there to try if this setup doesn't work for you.
 
     ```
-sudo apt install pulseaudio pavucontrol
-sudo apt remove pavumeter paman padevchooser
-```
+    sudo apt install pulseaudio pavucontrol
+    sudo apt remove pavumeter paman padevchooser
+    ```
 
 - Run these commands:
     ```
-mkdir -p /var/lib/AlexaPi/.config/pulse
-sudo cp /etc/pulse/client.conf /var/lib/AlexaPi/.config/pulse/
-```
+    mkdir -p /var/lib/AlexaPi/.config/pulse
+    sudo cp /etc/pulse/client.conf /var/lib/AlexaPi/.config/pulse/
+    ```
     Edit `/var/lib/AlexaPi/.config/pulse/client.conf` and set `autospawn=no`.
 
     Also if you see issues with permissions in the log file for /var/lib/AlexaPi (if you have an older install), you may need to run these commands: 
     ```
-# create and set a home directory for the user alexapi
-chown -R alexapi:alexapi /var/lib/AlexaPi/
-usermod --home /var/lib/AlexaPi alexapi
-```
+    # create and set a home directory for the user alexapi
+    chown -R alexapi:alexapi /var/lib/AlexaPi/
+    usermod --home /var/lib/AlexaPi alexapi
+    ```
 
 - Next, we add the _pi_ (or your user) and _alexapi_ users to the `pulse-access` group, and just for good measure add the _pulse_ user to the `audio` group:
 
     ```
-sudo adduser pulse audio
-sudo adduser <username or pi> pulse-access
-sudo adduser alexapi pulse-access
-```
+    sudo adduser pulse audio
+    sudo adduser <username or pi> pulse-access
+    sudo adduser alexapi pulse-access
+    ```
 
     If you are running the root override (like on a CHIP or Orange Pi), you also need to add the user root into the pulse-access group: `sudo adduser root pulse-access`.
 
@@ -146,43 +146,43 @@ sudo adduser alexapi pulse-access
 Create the file in you text editor, i used nano:
 
     ```
-sudo nano /etc/systemd/system/pulseaudio.service
-```
+    sudo nano /etc/systemd/system/pulseaudio.service
+    ```
 
     in the new blank file that opens, place the following text: 
 
     ```
-[Unit]
-Description=PulseAudio Daemon
+    [Unit]
+    Description=PulseAudio Daemon
 
-[Install]
-WantedBy=multi-user.target
+    [Install]
+    WantedBy=multi-user.target
 
-[Service]
-Type=simple
-PrivateTmp=true
-ExecStart=/usr/bin/pulseaudio --system --realtime --disallow-exit --no-cpu-limit
-```
+    [Service]
+    Type=simple
+    PrivateTmp=true
+    ExecStart=/usr/bin/pulseaudio --system --realtime --disallow-exit --no-cpu-limit
+    ```
 
     exit and save the file in the editor (for nano `[Ctrl] + x`, then `y`, then `[Enter]`)
 
 - Now we need to enable the systemd service so it starts automatically: 
     ```
-sudo systemctl enable pulseaudio.service
-```
+    sudo systemctl enable pulseaudio.service
+    ```
 
 - Last we need to configure `config.yaml` for AlexaPi to use PulseAudio:
 (If you didn't install AlexaPi in `/opt`, the file `config.yaml` is in your _AlexaPi/src_ directory.)
     ```
-sudo nano /etc/opt/AlexaPi/config.yaml 
-```
+    sudo nano /etc/opt/AlexaPi/config.yaml 
+    ```
 
     in this file, in the _sound_ section, set
     ```
-input_device: "pulse"
-output: "pulse"
-output_device: ""
-```
+    input_device: "pulse"
+    output: "pulse"
+    output_device: ""
+    ```
 
 - Reboot your system and check to see that everything is working.  If the audio playback is choppy, you can try installing VLC manually with `sudo apt-get install vlc`.
 
