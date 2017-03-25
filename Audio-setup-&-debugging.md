@@ -8,31 +8,16 @@ Once the adjustments have been made, you can save the settings using `alsactl st
 
 ## Debugging your setup
 
-If there is an error in your log file complaining about _alsaaudio_ you may need to tinker your audio setup.
+If there is an error in your log file complaining about _audio_ you may need to tinker your audio setup.
 These errors might be these:
 
 - Invalid `input_device` in config:
 
-    > alsaaudio.ALSAAudioError: No such file or directory [plughw:1]
+    If you use an incorrect / unlisted device name, AlexaPi will tell you and exit with the list of _correct_ options. 
 
-    Check the name of your sound card input device. Selecting the device `default` for input and / or output often works.
-
-    You can use these commands to figure out your device names:
-    ```
-    arecord -L
-    aplay -L
-    ```
-
-    If you use an incorrect / unlisted device name, AlexaPi will tell you and exit with the list of _correct_ options. If you for some reason cannot use a name from the list, use the override config option. Otherwise, please stick to the listed names.
-
-    To list your sound cards, use 
-    ``` 
-    aplay -l
-    arecord -l
-    ````
 - Another application is using your device:
     
-    > alsaaudio.ALSAAudioError: Device or resource busy [plughw:1]
+    > IOError: [Errno -9985] Device unavailable
 
     If you are running a desktop OS, it might be PulseAudio in user-session mode. You have to run PA in system-wide mode in order to run AlexaPi. Scroll down for more info.
 
