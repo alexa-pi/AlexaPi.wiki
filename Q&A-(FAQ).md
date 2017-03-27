@@ -55,9 +55,13 @@ git checkout dev
 and then run install normally. It is highly recommended you use a new config. Otherwise, you'd have to manually update your config, which can be much more difficult.
 
 ### Does AlexaPi support Amazon Music?
-Yes, but you have to apply at [Amazon Developer](https://developer.amazon.com) portal for permission. You'll find that in your device setting - same as when you registered the device.
+~Yes, but you have to apply at [Amazon Developer](https://developer.amazon.com) portal for permission. You'll find that in your device setting - same as when you registered the device.~
 
 **NOTE:** This is [currently suspended](https://github.com/alexa-pi/AlexaPi/issues/90#issuecomment-266217144) by Amazon. Also, they have stated that they allow this only for to-be-commercial devices (seen this in our gitter room).
+
+Amazon's reponse as posted by @illperipherals:
+
+> We apologize for the lack of clarity on Amazon Music approvals. Amazon Music is currently limited to Alexa-enabled devices that are approved for commercial distribution and use. If you are developing a commercial device, please let us know. We’d love to help. Thanks for being an AVS developer.
 
 ### Can I switch the language to German, etc?
 Not currently. (or at least we're not aware of such option)
