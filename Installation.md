@@ -55,11 +55,11 @@ Now that you have installed AlexaPi there's a couple of things you need to do.
 
 - Reboot your machine **or** start AlexaPi with 
     ```
-    systemctl start AlexaPi.service
+    sudo systemctl start AlexaPi.service
     ```
 - Check the status of AlexaPi with 
     ```
-    systemctl status AlexaPi.service
+    sudo systemctl status AlexaPi.service
     ```
     If it is not running, be sure to see the full **[logs](https://github.com/alexa-pi/AlexaPi/wiki/Debugging#logs)**.
 
