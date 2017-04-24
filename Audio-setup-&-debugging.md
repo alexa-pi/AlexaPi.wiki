@@ -23,7 +23,9 @@ These errors might be these:
 
 ### Checking if your system audio works
 1. To test playback, run `aplay /usr/share/sounds/alsa/Front_Center.wav`
-2. To rest recording, run `arecord -D yourdevice test.wav` - exit with CTRL+C and `aplay test.wav`
+2. To rest recording, run 
+    1. `arecord -f S16_LE -r 16000 -D your_input_device test.wav` - exit with CTRL+C and 
+    2. `aplay -f S16_LE -r 16000 test.wav` to play
 
 ## Checking AlexaPi's recordings
 
