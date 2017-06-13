@@ -54,6 +54,22 @@ git checkout dev
 
 and then run install normally. It is highly recommended you use a new config. Otherwise, you'd have to manually update your config, which can be much more difficult.
 
+### How to try use an older version
+
+> The streaming feature in _v1.5_ brought issues for some people. You can use this to roll-back to an older version if it worked for you.
+
+After you have done the `sudo git clone ...` do
+```
+cd /opt/AlexaPi
+git checkout v1.4 # For the version 1.4
+```
+
+and then run install normally. It is highly recommended you use a new config. Otherwise, you'd have to manually update your config, which can be much more difficult.
+
+For the list of available versions, see the list of [repository tags](https://github.com/alexa-pi/AlexaPi/tags).
+ 
+**WARNING:** Do not use an older version than 1.4!
+
 ### Does AlexaPi support Amazon Music?
 ~Yes, but you have to apply at [Amazon Developer](https://developer.amazon.com) portal for permission. You'll find that in your device setting - same as when you registered the device.~
 
