@@ -77,6 +77,9 @@ This is not up to us. Do that over at Amazon: https://alexa.amazon.com
 ### Why do I see the AlexaPi device offline in the Alexa app? / Why do I get "Timers and alarms are not currently supported on this device"?
 Because we use the old AVS API. This will change when we suport the new API.
 
+### Can I delete the devices from my Alexa app?
+Yes! It seems that you can manage all apps / devices that you have paired with your account via OAuth. Just visit [Manage Your Content and Devices > Your Devices](https://www.amazon.com/mn/dcw/myx.html#/home/devices/1).
+
 ### What's the difference between [Amazon's sample app](https://github.com/alexa/alexa-avs-sample-app) and AlexaPi?
 
 |                        | Amazon's sample app | AlexaPi              |
