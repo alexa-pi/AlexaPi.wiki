@@ -54,7 +54,7 @@ git checkout dev
 
 and then run install normally. It is highly recommended you use a new config. Otherwise, you'd have to manually update your config, which can be much more difficult.
 
-### How to try use an older version
+### How to use an older version
 
 > The streaming feature in _v1.5_ brought issues for some people. You can use this to roll-back to an older version if it worked for you.
 
