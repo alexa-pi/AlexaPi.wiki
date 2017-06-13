@@ -16,5 +16,6 @@ Since AlexaPi is an open(-source) project, anyone can contribute and luckily, ma
 * [Dion Gonano](https://github.com/dgonano)
 * [enclarify](https://github.com/enclarify)
 * [Mark Jozefiak](https://github.com/ImEmJay)
+* [Emerick Herve](https://github.com/EmerickH)
 
 If you feel your name should be here, please tell us or add yourself.
