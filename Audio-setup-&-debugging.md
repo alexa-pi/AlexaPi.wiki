@@ -164,11 +164,21 @@ Create the file in you text editor, i used nano:
     sudo nano /etc/opt/AlexaPi/config.yaml 
     ```
 
-    in this file, in the _sound_ section, set
+    in this file, in the _sound_ section, if you're using VLC handler set
     ```
     input_device: "pulse"
     output: "pulse"
     output_device: ""
+    ```
+    Or if you're using SoX set
+    ```
+    input_device: "pulse"
+    output: "pulseaudio"
+    output_device: ""
+    ```
+    and install the `libsox-fmt-pulse` package
+    ```
+    sudo apt-get install libsox-fmt-pulse
     ```
 
 - Reboot your system and check to see that everything is working.  If the audio playback is choppy, you can try installing VLC manually with `sudo apt-get install vlc`.
