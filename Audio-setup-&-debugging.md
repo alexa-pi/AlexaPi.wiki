@@ -23,7 +23,7 @@ These errors might be these:
 
 ### Checking if your system audio works
 1. To test playback, run `aplay /usr/share/sounds/alsa/Front_Center.wav`
-2. To rest recording, run 
+2. To test recording, run 
     1. `arecord -f S16_LE -r 16000 -D your_input_device test.wav` - exit with CTRL+C and 
     2. `aplay -f S16_LE -r 16000 test.wav` to play
 
@@ -72,7 +72,7 @@ Alternatively, if you don't need a button, nor LEDs, you can just use the _dummy
 
 ## PulseAudio
 
-You might get errors regarding PulseAudio. This is very probably due to the fact that you're running a GUI installation of your OS with PA in session mode and you want to run AlexaPi as a daemon under another user. Unfortunately things don't work like this, because this way PA is there only for the user _pi_.
+You might get errors regarding PulseAudio. This is very probably due to the fact that you're running a GUI installation of your OS with PA in session mode and you want to run AlexaPi as a daemon under another user. Unfortunately, things don't work like this, because this way PA is there only for the user _pi_.
 
 You have these options:
 
@@ -92,7 +92,7 @@ cp /etc/pulse/client.conf /var/lib/AlexaPi/.config/pulse/
 
 This is the preferred (and possibly the only sensible) way to run PA with AlexaPi. 
 
--- In addition i would call it experimental for now.
+-- In addition, I would call it experimental for now.
 
 Note that there are some warnings about unexpected behavior and the like, but you can safely ignore it. Read more about [system-wide PA](https://www.freedesktop.org/wiki/Software/PulseAudio/Documentation/User/SystemWide/) on their wiki.  
 
