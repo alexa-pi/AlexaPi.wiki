@@ -27,6 +27,11 @@ These errors might be these:
     1. `arecord -f S16_LE -r 16000 -D your_input_device test.wav` - exit with CTRL+C and 
     2. `aplay -f S16_LE -r 16000 test.wav` to play
 
+## Audio playback issues
+
+1. First check that you are on the latest version of your OS, VLC and the `python-vlc` package.
+2. Try SoX instead of VLC. Change `sound/playback_handler` to `sox` in your config. SoX doesn't handle some playlists correctly for now though. A lot of things might not work.
+
 ## Checking AlexaPi's recordings
 
 If you get _null_ responses, you might wanna check the sound AlexaPi records. First, run in the [Debug mode](https://github.com/alexa-pi/AlexaPi/wiki/Debugging#debug-mode) and then check the directory `/tmp/AlexaPi-runtime-xxx` (where _xxx_ is some random string) for the file `recording.wav`. This has to be played with special `aplay` settings:
