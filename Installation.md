@@ -18,6 +18,8 @@ First you need to obtain a set of credentials from Amazon to use the Alexa Voice
 
 ## 2. Install AlexaPi
 
+**NOTE:** For Windows, continue at https://github.com/EmerickH/EmerickH/blob/master/AlexaPi-wiki.md#windows
+
 1. Boot your PC and login to a command prompt.
 2. Make sure you are in `/opt` by issuing
 
