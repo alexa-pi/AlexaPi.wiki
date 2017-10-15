@@ -35,9 +35,25 @@ This is a nice and popular open-source engine.
 
 ### Snowboy
 
-**NOT YET AVAILABLE IN ALEXAPI** (but soon)
+**NOT YET MERGED IN ALEXAPI** (PR pending)
+
+Head over to the snowboy's docs as everything is very well explained there.
+
+#### Specific configuration options
+- **model** - a file with the trained model
+
+    Basically, you can use universal models (`.umdl`) like the default, or you can train your own (`.pmdl`) on the snowboy's website. To achieve the best result, record your audio on the same device that you run AlexaPi on & upload it to the website in order to get the best personal model possible.
+
+    Simply setting a wakeword as a text value is not possible here. The trained model file defines your wakeword.
+
+- **sensitivity**
+
+    from snowboy's docs:
+
+    > Detection sensitivity controls how sensitive the detection is. It is a value between 0 and 1. Increasing the sensitivity value lead to better detection rate, but also higher false alarm rate. It is an important parameter that you should play with in your actual application.
 
 #### Useful resources:
+- http://docs.kitt.ai/snowboy/
 - https://snowboy.kitt.ai/
 - https://github.com/Kitt-AI/snowboy
 - old forks of AlexaPi that have implemented snowboy _instead_ of pocketsphinx
