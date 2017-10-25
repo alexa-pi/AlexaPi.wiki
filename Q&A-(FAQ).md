@@ -80,7 +80,7 @@ Amazon's reponse as posted by @illperipherals:
 > We apologize for the lack of clarity on Amazon Music approvals. Amazon Music is currently limited to Alexa-enabled devices that are approved for commercial distribution and use. If you are developing a commercial device, please let us know. We’d love to help. Thanks for being an AVS developer.
 
 ### Can I switch the language to German, etc?
-Yes, just make sure your Account is a German one. You will have to pronoun "Alexa" in English but she will answer in German and recognize German too.
+Yes, just make sure your Account is a German one. Anyways you will pronoun "Alexa" in English but she will answer in German and recognize German too.
 
 ### Can I discover my devices with AlexaPi like with Echo?
 No. AVS API doesn't have a way to connect the devices to Amazon. You can probably still do this by setting up your own Alexa skills, but that's a different thing than AlexaPi.
