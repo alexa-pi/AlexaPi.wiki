@@ -35,9 +35,18 @@ This is a nice and popular open-source engine.
 
 ### Snowboy
 
-**NOT YET MERGED IN ALEXAPI** (PR pending)
+**Note: Currently in the `dev` branch only. And a little experimental.**
 
-Head over to the snowboy's docs as everything is very well explained there.
+The installation has to be done manually for now:
+
+```bash
+# Install snowboy dependencies as described in https://github.com/Kitt-AI/snowboy#ubunturaspberry-pipine64nvidia-jetson-tx1nvidia-jetson-tx2
+# If you're on Raspbian < Stretch or you simply have older swig3.0, you need to install a newer than from the repo.
+sudo apt-get install swig3.0 libatlas-base-dev
+
+# install snowboy
+sudo pip install git+https://github.com/Kitt-AI/snowboy.git
+```
 
 #### Specific configuration options
 - **model** - a file with the trained model
@@ -51,6 +60,8 @@ Head over to the snowboy's docs as everything is very well explained there.
     from snowboy's docs:
 
     > Detection sensitivity controls how sensitive the detection is. It is a value between 0 and 1. Increasing the sensitivity value lead to better detection rate, but also higher false alarm rate. It is an important parameter that you should play with in your actual application.
+
+Head over to the snowboy's docs as everything is very well explained there.
 
 #### Useful resources:
 - http://docs.kitt.ai/snowboy/
