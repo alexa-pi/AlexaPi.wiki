@@ -1,4 +1,6 @@
-## Since v1.5 (in Unreleased)
+## Since v1.6 (in Unreleased)
+
+## Since v1.5 (in v1.6)
 - `sound/`
     - removed `allow_unlisted_input_device`
     - `input_device` will probably be different for most of the users
