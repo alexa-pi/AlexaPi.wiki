@@ -56,6 +56,13 @@ If you can't figure it out yourself, be sure to post the output of those command
 
 If you are using HDMI out and are losing the first part of audio playback try running `vcgencmd force_audio hdmi 1`. See the [[Raspberry Pi section|Devices#raspberry-pi]] in [[Devices]] for details.
 
+### 3.5mm jack
+Raspbian defaults to the HDMI audio out. If you want to use the 3.5mm jack you can use 
+```
+sudo raspi-config 
+```
+and choose "Advanced Options" to force 3.5mm audio output.
+
 ### Arch Linux
 
 The internal audio is not enabled by default in Arch Linux see the [Raspberry Pi/Audio section in Arch wiki](https://wiki.archlinux.org/index.php/Raspberry_Pi#Audio) on how to do that manually.
