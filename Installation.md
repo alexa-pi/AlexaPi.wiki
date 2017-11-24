@@ -2,7 +2,7 @@
 
 First you need to obtain a set of credentials from Amazon to use the Alexa Voice service. Make a note of these credentials as you will be asked for them during the install process.
 
-- Login at [https://developer.amazon.com](https://developer.amazon.com) and go to `ALEXA`, then `Alexa Voice Service`.
+- Login at [https://developer.amazon.com](https://developer.amazon.com) and go to `Alexa` then `Your Alexa dashboards` then `ALEXA`, then `Alexa Voice Service`.
 - `Register a Product Type` > `Device`. 
 - You are at `Device Type Info` left tab.
     - For the `Device Type ID` and `Display Name` use something like _AlexaPi_ or whatever you want.
@@ -10,11 +10,15 @@ First you need to obtain a set of credentials from Amazon to use the Alexa Voice
 - You are at `Security Profile` left tab.
     - From the drop-down menu choose `Create a new profile`. 
     - Choose whatever for `Security Profile Name` and `Security Profile Description`. Hit `Next`.
-    - Under `Web Settings` horizontal tab hit `Edit` and: 
+    - Under `Web`: 
         - `Allowed Origins` - put there `http://localhost:5050` and `http://ALEXA.DEVICE.IP.ADDRESS:5050` 
         - `Allowed Return URLs` put `http://localhost:5050/code` and `http://ALEXA.DEVICE.IP.ADDRESS:5050/code`. 
         You have to replace `ALEXA.DEVICE.IP.ADDRESS` with the IP (for example 192.168.1.123) of your AlexaPi device (for example Raspberry Pi). This is especially necessary when you are installing from another computer than AlexaPi is gonna run on.
-- Fill some of the other stuff in.
+
+- You should now be at the devices page
+- Click `Manage` beside your new device
+- Click `Capabilities` and then enable timers and Cards > Cards with text only
+- Click `Update`.
 
 ## 2. Install AlexaPi
 
