@@ -1,6 +1,6 @@
 ## 1. Register at Amazon
 
-First you need to obtain a set of credentials from Amazon to use the Alexa Voice service. Make a note of these credentials as you will be asked for them during the install process.
+First you need to obtain a set of credentials from Amazon to use the Alexa Voice service. Make a note of these credentials as you will be asked for them during the install process. Make sure to record both security IDs, descriptions, etc. and ones for the device.
 
 - Login at [https://developer.amazon.com](https://developer.amazon.com) and go to `Alexa` then `Your Alexa dashboards` (top right) then `ALEXA`, then `Alexa Voice Service`.
 - `Register a Product Type` > `Device`. 
