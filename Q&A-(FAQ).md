@@ -36,7 +36,7 @@
     sudo rm /var/log/AlexaPi.log
     sudo rm /etc/init.d/AlexaPi
 
-    systemctl daemon-reload
+    sudo systemctl daemon-reload
     ```
 
 3. (optional) Remove all configuration:
