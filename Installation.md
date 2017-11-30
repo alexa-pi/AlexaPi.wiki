@@ -2,7 +2,7 @@
 
 First you need to obtain a set of credentials from Amazon to use the Alexa Voice service. Make a note of these credentials as you will be asked for them during the install process.
 
-- Login at [https://developer.amazon.com](https://developer.amazon.com) and go to `Alexa` then `Your Alexa dashboards` then `ALEXA`, then `Alexa Voice Service`.
+- Login at [https://developer.amazon.com](https://developer.amazon.com) and go to `Alexa` then `Your Alexa dashboards` (top right) then `ALEXA`, then `Alexa Voice Service`.
 - `Register a Product Type` > `Device`. 
 - You are at `Device Type Info` left tab.
     - For the `Device Type ID` and `Display Name` use something like _AlexaPi_ or whatever you want.
