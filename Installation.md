@@ -11,8 +11,8 @@ First you need to obtain a set of credentials from Amazon to use the Alexa Voice
     - From the drop-down menu choose `Create a new profile`. 
     - Choose whatever for `Security Profile Name` and `Security Profile Description`. Hit `Next`.
     - Under `Web`: 
-        - `Allowed Origins` - put there `http://localhost:5050` and `http://ALEXA.DEVICE.IP.ADDRESS:5050` 
-        - `Allowed Return URLs` put `http://localhost:5050/code` and `http://ALEXA.DEVICE.IP.ADDRESS:5050/code`. 
+        - `Allowed Origins` - put there `http://localhost:5050`, `https://localhost:5050`, `http://ALEXA.DEVICE.IP.ADDRESS:5050` and `https://ALEXA.DEVICE.IP.ADDRESS:5050`
+        - `Allowed Return URLs` put `http://localhost:5050/code`, `https://localhost:5050/code`, `http://ALEXA.DEVICE.IP.ADDRESS:5050/code` and `https://ALEXA.DEVICE.IP.ADDRESS:5050/code`. 
         You have to replace `ALEXA.DEVICE.IP.ADDRESS` with the IP (for example 192.168.1.123) of your AlexaPi device (for example Raspberry Pi). This is especially necessary when you are installing from another computer than AlexaPi is gonna run on.
 
 - You should now be at the devices page
