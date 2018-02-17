@@ -105,3 +105,13 @@ Yes! It seems that you can manage all apps / devices that you have paired with y
 | device support         | unknown             | excellent            |
 | AVS API support        | excellent           | uses old API version |
 | community development  | no ([bugfixes only](https://github.com/alexa/alexa-avs-sample-app/blob/master/CONTRIBUTING.md#pull-requests))  | YES                  |
+
+### How do I run a local command / script when I say X?
+
+There is no direct, nor easy solution. Keep in mind, that AlexaPi is simply only a client to AVS - in sends and receives voice to/from AVS, it doesn't do much else. Voice recognition in AlexaPi is used only to trigger it.
+
+There are these options:
+
+1. Make your own skill or use an existing skill that _somehow_ connects back to your device to your own application.
+2. Hack AlexaPi so there is another listener apart from for the trigger word only. This will be more CPU hungry, although when using snowboy, it might be doable.
+3. Give up and use [mycroft](https://github.com/MycroftAI/mycroft-core).
