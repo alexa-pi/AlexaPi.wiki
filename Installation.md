@@ -1,14 +1,17 @@
 ## 1. Register at Amazon
 
-First you need to obtain a set of credentials from Amazon to use the Alexa Voice service. Make a note of these credentials as you will be asked for them during the install process. Make sure to record both security IDs, descriptions, etc. and ones for the device.
+First you need to obtain a set of credentials from Amazon to use the Alexa Voice service. Make a note of these credentials as you will be asked for them during the install process. Make sure to record your Product ID, Security Profile description, Security Profile ID, Client ID, and Client Secret for the device.
 
-- Login at [https://developer.amazon.com](https://developer.amazon.com) and go to `Alexa` then `Your Alexa dashboards` (top right) then `ALEXA`, then `Alexa Voice Service`.
-- `Register a Product Type` > `Device`. 
-- You are at `Device Type Info` left tab.
-    - For the `Device Type ID` and `Display Name` use something like _AlexaPi_ or whatever you want.
-     - `Next`
-- You are at `Security Profile` left tab.
-    - From the drop-down menu choose `Create a new profile`. 
+- Login at [https://developer.amazon.com](https://developer.amazon.com) and go to `Alexa` then `Your Alexa Consoles` (top right) then `Products`.
+- Click `Create Product`. 
+- You are at `Product Information` page.
+    - For the `Product ID` and `Product name` use something like _AlexaPi_ or whatever you want.
+    - For `Product Type` select `Alexa-Enabled Device`
+    - For `Category` and `Description` enter whatever you want
+    - All other fields can be filled out how you plan to use your AlexaPi
+    - `Next`
+- You are at `Security Profile` page.
+    - Click `Create New Profile`. 
     - Choose whatever for `Security Profile Name` and `Security Profile Description`. Hit `Next`.
     - Under `Web`: 
         - `Allowed Origins` - put there `http://localhost:5050`, `https://localhost:5050`, `http://ALEXA.DEVICE.IP.ADDRESS:5050` and `https://ALEXA.DEVICE.IP.ADDRESS:5050`
@@ -17,7 +20,10 @@ First you need to obtain a set of credentials from Amazon to use the Alexa Voice
 
 - You should now be at the devices page
 - Click `Manage` beside your new device
-- Click `Capabilities` and then enable timers and Cards > Cards with text only
+- Click `Capabilities` and then enable:
+    - `Named Timers and Reminders`
+    - `Display Cards`
+        - `Display Cards with Text`
 - Click `Update`.
 
 ## 2. Install AlexaPi
@@ -52,6 +58,8 @@ First you need to obtain a set of credentials from Amazon to use the Alexa Voice
     ```
 
     Follow instructions...
+
+**NOTE:** When asked for Device Type ID, use your Product ID
 
 ## 3. Post-installation steps
 
