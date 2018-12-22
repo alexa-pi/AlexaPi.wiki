@@ -1,4 +1,7 @@
-## Since v1.6 (in Unreleased)
+## Since v1.7 (in Unreleased)
+
+## Since v1.6
+- there is `triggers/snowboy` now, when using _snowboy_
 
 ## Since v1.5 (in v1.6)
 - `sound/`
