@@ -35,8 +35,6 @@ This is a nice and popular open-source engine.
 
 ### Snowboy
 
-**Note: Currently in the `dev` branch only. And a little experimental.**
-
 The installation has to be done manually for now:
 
 ```bash
@@ -45,7 +43,7 @@ The installation has to be done manually for now:
 sudo apt-get install swig3.0 libatlas-base-dev
 
 # install snowboy
-sudo pip install git+https://github.com/Kitt-AI/snowboy.git
+sudo pip3 install git+https://github.com/Kitt-AI/snowboy.git
 ```
 
 #### Specific configuration options
