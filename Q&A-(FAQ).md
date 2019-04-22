@@ -108,7 +108,7 @@ Yes! It seems that you can manage all apps / devices that you have paired with y
 
 ### How do I run a local command / script when I say X?
 
-There is no direct, nor easy solution. Keep in mind, that AlexaPi is simply only a client to AVS - in sends and receives voice to/from AVS, it doesn't do much else. Voice recognition in AlexaPi is used only to trigger it.
+There is no direct, nor easy solution. Keep in mind, that AlexaPi is simply only a client to AVS - it sends and receives voice to/from AVS, it doesn't do much else. Voice recognition in AlexaPi is used only to trigger it.
 
 There are these options:
 
